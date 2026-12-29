@@ -71,6 +71,21 @@
   .tab .cnt { font-size: 10px; font-weight: 900; color: #d6336c; margin-left: 1px; }
   .tab.active .cnt { color: #ffc2d0; }
 
+  /* ── Audience tabs (🇰🇷 韓国で人気 / 🇯🇵 日本人に人気) ── */
+  .audience { padding: 11px 14px 0; }
+  .aud-tabs { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 5px; padding: 4px; border-radius: 16px; background: #efeae2; border: 1px solid #e4ddd3; }
+  .aud-tab { height: 44px; border: none; border-radius: 12px; background: transparent; display: flex; align-items: center; justify-content: center; gap: 4px; padding: 0 4px; font-size: 13px; font-weight: 900; color: #8d857b; letter-spacing: -.4px; white-space: nowrap; transition: background .15s, color .15s, box-shadow .15s; }
+  .aud-tab .aud-emoji { flex: none; font-size: 14px; line-height: 1; }
+  .aud-tab .aud-cnt { flex: none; min-width: 20px; height: 17px; padding: 0 5px; border-radius: 999px; background: #e4ddd3; color: #7b7369; font-size: 9.5px; font-weight: 900; display: inline-flex; align-items: center; justify-content: center; line-height: 1; letter-spacing: 0; }
+  .aud-tab[data-aud="kr"].active { background: var(--ink); color: #fff; box-shadow: 0 3px 10px rgba(47,43,39,.22); }
+  .aud-tab[data-aud="jp"].active { background: var(--pink); color: #fff; box-shadow: 0 3px 10px rgba(255,90,121,.30); }
+  .aud-tab[data-aud="kr"].active .aud-cnt { background: rgba(255,255,255,.2); color: #fff; }
+  .aud-tab[data-aud="jp"].active .aud-cnt { background: rgba(255,255,255,.24); color: #fff; }
+  .aud-insight { margin-top: 6px; padding: 7px 10px 6px; border-radius: 11px; border: 1px solid #e4ddd3; background: #f6f3ee; color: #4a443d; font-size: 10.2px; font-weight: 700; line-height: 1.45; letter-spacing: -.1px; }
+  .aud-insight.jp { border-color: var(--pink-line); background: var(--pink-soft); color: #a61e4d; }
+  .aud-insight .src { display: block; margin-top: 2px; font-size: 8.5px; font-weight: 600; color: #a59d92; letter-spacing: 0; }
+  .aud-insight.jp .src { color: #c58a9b; }
+
   /* ── Filters ── */
   .filters { padding: 9px 14px 8px; border-bottom: 1px solid var(--line); }
   .brandtabs { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 5px; }
@@ -121,8 +136,10 @@
   .price b { font-size: 15px; font-weight: 900; letter-spacing: -.35px; }
   .price i { font-style: normal; color: #c9c1b7; font-weight: 700; font-size: 11px; }
   .price span { font-size: 11px; font-weight: 800; color: #6f665b; }
-  .tags { margin-top: 4px; font-size: 10px; font-weight: 700; color: #7b7369; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-height: 14px; }
+  .tags { margin-top: 4px; display: flex; align-items: center; gap: 4px; font-size: 10px; font-weight: 700; color: #7b7369; min-height: 14px; }
+  .tags .tag-txt { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .tags .q { color: #e03131; }
+  .both-pill { flex: none; display: inline-flex; align-items: center; height: 14px; padding: 0 4px; border-radius: 4px; background: var(--amber-soft); border: 1px solid #ffe0a8; color: var(--amber); font-size: 8px; font-weight: 900; line-height: 1; letter-spacing: -.1px; white-space: nowrap; }
   .copy { margin-top: 8px; width: 100%; height: 30px; border-radius: 9px; border: 1px solid #ffe0e7; background: var(--pink-soft); color: #d6336c; font-size: 10px; font-weight: 800; display: flex; align-items: center; justify-content: center; gap: 4px; }
   .copy:active { transform: scale(.97); }
   .copy.copied { background: #e6fcf5; border-color: #96f2d7; color: #087f5b; }
@@ -220,6 +237,12 @@
   .d-kr { margin-top: 12px; border: 1.5px solid var(--pink-line); background: var(--pink-soft); border-radius: 12px; padding: 10px 12px; }
   .d-kr .lab { font-size: 9px; font-weight: 800; color: #c2255c; letter-spacing: .2px; }
   .d-kr .kr { font-family: "Noto Sans KR", sans-serif; font-size: 19px; font-weight: 900; letter-spacing: -.3px; line-height: 1.3; margin-top: 2px; word-break: keep-all; overflow-wrap: break-word; }
+  .d-pick { margin-top: 10px; display: flex; align-items: flex-start; gap: 6px; background: #fbf9f5; border: 1px solid var(--line); border-radius: 10px; padding: 7px 9px; font-size: 11px; font-weight: 700; line-height: 1.45; color: #4a443d; }
+  .d-aud { flex: none; font-size: 9px; font-weight: 900; line-height: 1; padding: 4px 6px; border-radius: 6px; white-space: nowrap; }
+  .d-aud.kr { background: var(--ink); color: #fff; }
+  .d-aud.jp { background: var(--pink); color: #fff; }
+  .d-aud.both { background: var(--amber-soft); border: 1px solid #ffe0a8; color: var(--amber); }
+  .d-pick-txt { flex: 1; min-width: 0; }
   .d-tip { margin-top: 11px; padding: 8px 10px; border-left: 3px solid var(--pink); background: #fbf9f5; border-radius: 0 8px 8px 0; font-size: 11.5px; font-weight: 700; line-height: 1.45; }
   .d-note { margin-top: 7px; font-size: 10px; color: var(--sub); line-height: 1.5; }
   .d-warn { margin-top: 9px; background: var(--danger-soft); border: 1px solid #ffc9c9; border-radius: 10px; padding: 8px 10px; font-size: 10.5px; font-weight: 700; color: #c92a2a; line-height: 1.45; }
@@ -298,6 +321,10 @@
     .rate { font-size: 9px; padding: 3px 6px; }
     .tabs { padding: 0 10px 8px; gap: 4px; }
     .tab { font-size: 10px; letter-spacing: -.5px; gap: 2px; }
+    .audience { padding: 9px 11px 0; }
+    .aud-tab { font-size: 12.5px; gap: 3px; }
+    .aud-tab .aud-emoji { font-size: 13px; }
+    .aud-insight { font-size: 9.8px; padding: 6px 8px 5px; }
     .filters { padding: 8px 11px 7px; }
     .grid { padding: 10px 11px 4px; gap: 9px; }
   }
@@ -324,6 +351,16 @@
 
   <!-- ============ LIST VIEW ============ -->
   <main id="view-list">
+    <div class="audience">
+      <div class="aud-tabs" id="audTabs" role="tablist" aria-label="人気のタイプ">
+        <button class="aud-tab active" id="audKr" type="button" data-aud="kr" role="tab" aria-selected="true"><span class="aud-emoji" aria-hidden="true">🇰🇷</span><span class="aud-name">韓国で人気</span><span class="aud-cnt" id="audCountKr">18</span></button>
+        <button class="aud-tab" id="audJp" type="button" data-aud="jp" role="tab" aria-selected="false"><span class="aud-emoji" aria-hidden="true">🇯🇵</span><span class="aud-name">日本人に人気</span><span class="aud-cnt" id="audCountJp">17</span></button>
+      </div>
+      <div class="aud-insight" id="audInsight">
+        <span id="audInsightText">韓国の現地データで実際に売れている定番＆2026年ヒット商品！（例：限定ソンもち米大福・ソンシギョン弁当）</span>
+        <span class="src">2026年 韓国経済・毎日経済・ソウル経済ほか</span>
+      </div>
+    </div>
     <div class="filters">
       <div class="brandtabs" id="brandTabs" role="tablist" aria-label="ブランド">
         <button class="bt active" data-brand="ALL">すべて</button>
@@ -346,7 +383,7 @@
         <button class="cat-chip" data-cat="おつまみ">おつまみ</button>
         <button class="cat-chip" data-cat="冷蔵">冷蔵</button>
       </div>
-      <div class="count-row"><span id="countText">全<b>30</b>件を表示中</span><span>価格は店舗・時期で変わります</span></div>
+      <div class="count-row"><span id="countText">全<b>18</b>件を表示中</span><span>価格は店舗・時期で変わります</span></div>
     </div>
 
     <div class="grid" id="listRoot"></div>
@@ -364,7 +401,7 @@
     <div class="foot">
       <b>価格・在庫について</b>：2026年12月時点の各コンビニ公式情報・発表をもとにした目安です。価格は店舗・時期で変わります。円換算は1,000ウォン≒約120円（2026年12月時点の目安）で計算しています。<br />
       <b>検疫NG</b>：肉（ソーセージ・ハム・牛肉・豚肉・鶏肉など）を含む商品は日本への持ち込みが禁止されています。韓国で食べきってください。<br />
-      <b>順位</b>：🥇🥈🥉は各コンビニの外国人購入ランキングをもとにした編集部の目安です。<br />
+      <b>順位</b>：🥇🥈🥉は「🇰🇷 韓国で人気」「🇯🇵 日本人に人気」各タブの2026年データ（韓国経済・毎日経済・ソウル経済ほか）をもとにした編集部の目安です。<br />
       写真：各コンビニ公式サイト・発表資料・K-COMBO／편의점도감掲載の商品画像。
     </div>
   </main>
@@ -500,7 +537,12 @@
   const BRAND_SHORT = { 'CU': 'CU', 'GS25': 'GS25', '7-ELEVEN': 'セブン' };
   const BRAND_CLASS = { 'CU': 'CU', 'GS25': 'GS25', '7-ELEVEN': 'SEVEN' };
   const CLIP_KEY = 'kr-conbini-jp-clips-v1';
-  const state = { tab: 'list', brand: 'ALL', cat: 'ALL', q: '' };
+  const state = { tab: 'list', brand: 'ALL', cat: 'ALL', q: '', aud: 'kr' };
+  const AUD = {
+    kr: { label: '韓国で人気', insight: '韓国の現地データで実際に売れている定番＆2026年ヒット商品！（例：限定ソンもち米大福・ソンシギョン弁当）' },
+    jp: { label: '日本人に人気', insight: 'CU・GS25 2026年 外国人/日本人データ中心！ビヨットは日本人1位、グリークヨーグルトは韓国人100位外→外国人2位👀' }
+  };
+  const AUD_DETAIL = { kr: '🇰🇷 韓国で人気', jp: '🇯🇵 日本人にも人気', both: '🇰🇷🇯🇵 両方で人気' };
   let clerkSlug = null;
   let clips = loadClips();
 
@@ -628,9 +670,21 @@
     return String(s).toLowerCase().replace(/[\u30a1-\u30f6]/g, c => String.fromCharCode(c.charCodeAt(0) - 0x60));
   }
 
+  /* ── audience tabs (🇰🇷 韓国で人気 / 🇯🇵 日本人に人気) ── */
+  function inAud(it, aud){
+    if (aud === 'kr') return it.audience === 'kr' || it.audience === 'both';
+    return it.audience === 'jp' || it.audience === 'both';
+  }
+  function rankFor(it, aud){
+    if (aud === 'kr') return it.rank_kr || 0;
+    if (aud === 'jp') return it.rank_jp || 0;
+    return it.rank_kr || it.rank_jp || 0;
+  }
+
   function filtered(){
     const terms = toHira(state.q.trim()).split(/\s+/).filter(Boolean);
     return ITEMS.filter(it => {
+      if (!inAud(it, state.aud)) return false;
       if (state.brand !== 'ALL' && it.brand !== state.brand) return false;
       if (state.cat !== 'ALL' && !(it.cats || []).includes(state.cat)) return false;
       if (terms.length) {
@@ -641,13 +695,15 @@
         if (!terms.every(t => hay.includes(t))) return false;
       }
       return true;
-    }).sort((a, b) => (a.rank || 99) - (b.rank || 99));
+    }).sort((a, b) => (rankFor(a, state.aud) || 99) - (rankFor(b, state.aud) || 99));
   }
 
   /* ── card ── */
-  function cardHTML(it){
+  function cardHTML(it, aud){
     const on = clips.has(it.slug);
-    const medal = it.rank ? `<span class="medal m${it.rank}">${it.rank === 1 ? '🥇' : it.rank === 2 ? '🥈' : '🥉'} ${it.rank}位</span>` : '';
+    const rk = rankFor(it, aud);
+    const medal = rk ? `<span class="medal m${rk}">${rk === 1 ? '🥇' : rk === 2 ? '🥈' : '🥉'} ${rk}位</span>` : '';
+    const bothPill = it.audience === 'both' ? '<span class="both-pill">両方人気</span>' : '';
     const tags = H.hashtags(it).map(t => t === '#検疫NG' ? `<span class="q">${t}</span>` : t).join(' ');
     return `<article class="card" data-slug="${it.slug}">
       <div class="thumb">
@@ -658,7 +714,7 @@
       </div>
       <div class="name">${esc(it.name_ja)}</div>
       <div class="price"><b>${won(it.price_krw)}</b><i>/</i><span>${yen(it.price_krw)}</span></div>
-      <div class="tags">${tags}</div>
+      <div class="tags">${bothPill}<span class="tag-txt">${tags}</span></div>
       <button class="copy" data-copy="${it.slug}">📋 韓国語コピー</button>
     </article>`;
   }
@@ -671,7 +727,7 @@
       root.innerHTML = `<div class="empty" style="grid-column:1/-1"><div class="ic">🔍</div><b>該当する商品がありません</b><p>検索ワードやブランド・カテゴリを変えてみてください。</p></div>`;
       return;
     }
-    root.innerHTML = arr.map(cardHTML).join('');
+    root.innerHTML = arr.map(it => cardHTML(it, state.aud)).join('');
   }
 
   function renderClip(){
@@ -682,7 +738,7 @@
       root.innerHTML = `<div class="empty" style="grid-column:1/-1"><div class="ic">♡</div><b>まだクリップがありません</b><p>商品カードの「♡ クリップ」を押すと、ここに保存されます。<br />保存した商品はこの端末に残ります。</p><button class="btn-go" id="goListBtn" type="button">商品リストを見る</button></div>`;
       return;
     }
-    root.innerHTML = arr.map(cardHTML).join('');
+    root.innerHTML = arr.map(it => cardHTML(it, null)).join('');
   }
 
   function toggleClip(slug){
@@ -751,6 +807,7 @@
         </div>
       </div>
       <div class="d-kr"><div class="lab">韓国語の商品名（検索用）</div><div class="kr" id="detailKr">${esc(it.name_ko)}</div></div>
+      ${it.pick_reason ? `<div class="d-pick"><span class="d-aud ${it.audience}">${AUD_DETAIL[it.audience] || ''}</span><span class="d-pick-txt">${esc(it.pick_reason)}</span></div>` : ''}
       <div class="d-tip">${esc(it.tip)}</div>
       <div class="d-note">${esc(it.note)}</div>
       ${it.quarantine ? `<div class="d-warn">⚠️ 検疫NG：肉が入っているため日本へ持ち帰れません。韓国で食べきってください。</div>` : ''}
@@ -801,6 +858,32 @@
     if (tab === 'clip') renderClip();
     window.scrollTo(0, 0);
   }
+
+  /* ── audience toggle ── */
+  const audInsight = document.getElementById('audInsight');
+  const audInsightText = document.getElementById('audInsightText');
+  function initAud(){
+    document.getElementById('audCountKr').textContent = String(ITEMS.filter(i => inAud(i, 'kr')).length);
+    document.getElementById('audCountJp').textContent = String(ITEMS.filter(i => inAud(i, 'jp')).length);
+    audInsight.classList.toggle('jp', state.aud === 'jp');
+    audInsightText.textContent = AUD[state.aud].insight;
+  }
+  function switchAud(aud){
+    if (!AUD[aud]) return;
+    state.aud = aud;
+    document.querySelectorAll('.aud-tab').forEach(b => {
+      const on = b.dataset.aud === aud;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    audInsight.classList.toggle('jp', aud === 'jp');
+    audInsightText.textContent = AUD[aud].insight;
+    renderList();
+  }
+  document.getElementById('audTabs').addEventListener('click', e => {
+    const b = e.target.closest('.aud-tab'); if (!b) return;
+    switchAud(b.dataset.aud);
+  });
 
   /* ── events ── */
   document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => switchTab(b.dataset.tab)));
@@ -881,6 +964,7 @@
 
   /* init */
   updateClipCount();
+  initAud();
   renderList();
   renderClip();
   renderCheck();

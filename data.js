@@ -1,4 +1,3 @@
-window.KR_RATE = 0.12; // 1,000ウォン ≒ 約120円（目安）
 window.KR_ITEMS = [
  {
   "slug": "banana-milk",
@@ -16,10 +15,13 @@ window.KR_ITEMS = [
   "status": "人気",
   "date_label": "",
   "tip": "緑のふたが定番。水色はライト、黒は無糖。",
-  "note": "CUの2026年 外国人売上1位（お酒・たばこを除く）。",
+  "note": "CU・GS25 2026年 外国人売上1位（お酒・たばこを除く）。日本人客の購入は2位。",
+  "audience": "both",
+  "rank_kr": 0,
+  "rank_jp": 2,
+  "pick_reason": "CU・GS25 外国人売上1位。日本人客の購入は2位",
   "sweet": true,
   "img": "images/banana-milk.jpg",
-  "rank": 1,
   "memo": "まずはこれ。朝に一本"
  },
  {
@@ -39,9 +41,12 @@ window.KR_ITEMS = [
   "date_label": "",
   "tip": "クリームがたっぷり。冷蔵棚にあります。",
   "note": "シリーズ累計1億個の看板商品。",
+  "audience": "kr",
+  "rank_kr": 1,
+  "rank_jp": 0,
+  "pick_reason": "シリーズ累計1億個。韓国No.1のチョコ生クリームパン",
   "sweet": true,
   "img": "images/yonsei-choco-cream-bread.jpg",
-  "rank": 0,
   "memo": "ホテルの朝ごはんに◎"
  },
  {
@@ -60,10 +65,13 @@ window.KR_ITEMS = [
   "status": "人気",
   "date_label": "",
   "tip": "ピスタチオ×カダイフ。2026年の大ヒット。",
-  "note": "累計400万個。外国人の購入が約25%。",
+  "note": "累計400万個の約25%を外国人が購入。CU 外国人売上2位。",
+  "audience": "both",
+  "rank_kr": 0,
+  "rank_jp": 0,
+  "pick_reason": "400万個の25%が外国人。CU外国人売上2位",
   "sweet": true,
   "img": "images/dubai-chewy-cookie.jpg",
-  "rank": 2,
   "memo": "今いちばんの話題作"
  },
  {
@@ -83,9 +91,12 @@ window.KR_ITEMS = [
   "date_label": "",
   "tip": "とろけるチョコ×カダイフ。冷蔵0〜10℃。",
   "note": "2026年に240万個販売。",
+  "audience": "kr",
+  "rank_kr": 0,
+  "rank_jp": 0,
+  "pick_reason": "2026年に240万個。とろけるチョコ×カダイフ",
   "sweet": true,
   "img": "images/kadaif-chapsal.jpg",
-  "rank": 0,
   "memo": "とろけるチョコがクセになる"
  },
  {
@@ -105,9 +116,12 @@ window.KR_ITEMS = [
   "date_label": "12/17発売",
   "tip": "SNSで話題のメレンゲロールを商品化。",
   "note": "コンビニ業界で初めて商品化。",
+  "audience": "kr",
+  "rank_kr": 0,
+  "rank_jp": 0,
+  "pick_reason": "SNSで話題のメレンゲロールを業界初商品化",
   "sweet": true,
   "img": "images/pistachio-meringue-roll.jpg",
-  "rank": 0,
   "memo": "12月の新作。SNSで話題"
  },
  {
@@ -127,9 +141,12 @@ window.KR_ITEMS = [
   "date_label": "",
   "tip": "バナナ牛乳を注いで「トゥンバラテ」に。",
   "note": "2026年 外国人の購入4位。",
+  "audience": "jp",
+  "rank_kr": 0,
+  "rank_jp": 0,
+  "pick_reason": "外国人の購入4位。バナナ牛乳と混ぜる「トゥンバラテ」に",
   "sweet": false,
   "img": "images/delaffe-icecup.jpg",
-  "rank": 0,
   "memo": "バナナ牛乳と合わせて"
  },
  {
@@ -149,9 +166,12 @@ window.KR_ITEMS = [
   "date_label": "",
   "tip": "日本と同じ味。ハズレなし。",
   "note": "三角おにぎりの売上トップ10のうち9つがツナマヨ。",
+  "audience": "jp",
+  "rank_kr": 0,
+  "rank_jp": 0,
+  "pick_reason": "日本と同じツナマヨ味。外国人にも安心の三角おにぎり",
   "sweet": false,
   "img": "images/tuna-mayo-onigiri.jpg",
-  "rank": 0,
   "memo": "小腹がすいたらこれ"
  },
  {
@@ -170,10 +190,13 @@ window.KR_ITEMS = [
   "status": "定番",
   "date_label": "",
   "tip": "別添えのチョコリングを入れて混ぜるだけ。",
-  "note": "日本人客の購入1位（CU発表・2025年）。2+1は2026年12月の公式掲載。",
+  "note": "日本人客の購入1位（CU 2025年発表・GS25 2026年12月集計）。2+1は2026年12月の公式掲載。",
+  "audience": "jp",
+  "rank_kr": 0,
+  "rank_jp": 1,
+  "pick_reason": "日本人客の購入1位。混ぜるだけのチョコリング",
   "sweet": true,
   "img": "images/biyott-choco-ring.jpg",
-  "rank": 0,
   "memo": "まぜるだけの定番"
  },
  {
@@ -193,9 +216,12 @@ window.KR_ITEMS = [
   "date_label": "",
   "tip": "まろやか辛口。日本人客に人気。",
   "note": "2+1は2026年12月の公式掲載。",
+  "audience": "both",
+  "rank_kr": 0,
+  "rank_jp": 0,
+  "pick_reason": "日本人客に人気のまろやか辛口カップ麺",
   "sweet": false,
   "img": "images/shin-ramyun-toomba.jpg",
-  "rank": 0,
   "memo": "辛いのが苦手でもOK！"
  },
  {
@@ -215,9 +241,12 @@ window.KR_ITEMS = [
   "date_label": "",
   "tip": "牛肉入り。日本へは持ち込めません。",
   "note": "肉入りは検疫NG。韓国で食べきって。",
+  "audience": "kr",
+  "rank_kr": 0,
+  "rank_jp": 0,
+  "pick_reason": "韓国の定番、牛プルコギのビビンバ弁当",
   "sweet": false,
   "img": "images/sobulgogi-bibimbap.jpg",
-  "rank": 0,
   "memo": "ホテルの夜食に◎"
  },
  {
@@ -237,9 +266,12 @@ window.KR_ITEMS = [
   "date_label": "",
   "tip": "もちもち生地に牛乳クリーム。",
   "note": "GS25の冷蔵デザート売上上位。",
+  "audience": "jp",
+  "rank_kr": 0,
+  "rank_jp": 0,
+  "pick_reason": "ソウル牛乳のミルクもちロール。冷蔵デザート人気上位",
   "sweet": true,
   "img": "images/seoulmilk-mochi-roll.jpg",
-  "rank": 0,
   "memo": "もちもち派はこっち"
  },
  {
@@ -258,10 +290,13 @@ window.KR_ITEMS = [
   "status": "人気",
   "date_label": "",
   "tip": "混ぜて食べる。朝ごはんにも。",
-  "note": "外国人客の購入1位（GS25・セブンイレブン）。",
+  "note": "GS25 外国人客の購入2位。韓国人の全体ランキングは100位圏外。",
+  "audience": "jp",
+  "rank_kr": 0,
+  "rank_jp": 3,
+  "pick_reason": "GS25外国人購入2位なのに、韓国人ランキングは100位圏外👀",
   "sweet": true,
   "img": "images/yozm-greek-yogurt.jpg",
-  "rank": 3,
   "memo": "朝ごはんに◎"
  },
  {
@@ -280,10 +315,13 @@ window.KR_ITEMS = [
   "status": "新作",
   "date_label": "9月発売",
   "tip": "凍ったままはシャーベット状、少し解凍してもちもち。",
-  "note": "発売1か月で60万個以上。",
+  "note": "発売初日10万個・1か月で70万個。9月GS25の配送・ピックアップ売上1位。",
+  "audience": "kr",
+  "rank_kr": 2,
+  "rank_jp": 0,
+  "pick_reason": "初日10万個・1か月70万個。9月GS25配送売上1位",
   "sweet": true,
   "img": "images/hanjeongseon-yogurt-mochi.jpg",
-  "rank": 0,
   "memo": "シャーベット状でもおいしい"
  },
  {
@@ -303,9 +341,12 @@ window.KR_ITEMS = [
   "date_label": "11/5発売",
   "tip": "植物園キンパとコラボ。1か月で100万本。",
   "note": "発売1か月で100万本超。",
+  "audience": "kr",
+  "rank_kr": 0,
+  "rank_jp": 0,
+  "pick_reason": "植物園キンパコラボ。1か月で100万本のヒット",
   "sweet": false,
   "img": "images/myeongran-kimbap.jpg",
-  "rank": 0,
   "memo": "韓国ののり巻きを1本"
  },
  {
@@ -325,9 +366,12 @@ window.KR_ITEMS = [
   "date_label": "11/5発売",
   "tip": "飛びことツナ、熟成キムチ。植物園キンパとコラボ。",
   "note": "植物園キンパとのコラボ2種のひとつ。",
+  "audience": "kr",
+  "rank_kr": 0,
+  "rank_jp": 0,
+  "pick_reason": "飛びこと熟成キムチのピリ辛キンパ",
   "sweet": false,
   "img": "images/nalchial-kimbap.jpg",
-  "rank": 0,
   "memo": "ピリ辛好きに"
  },
  {
@@ -347,9 +391,12 @@ window.KR_ITEMS = [
   "date_label": "11/5発売",
   "tip": "レンジで温めるだけ。チーズとペパロニのせ。",
   "note": "かき氷チェーン・ソルビンとのコラボ冷凍デザート。",
+  "audience": "kr",
+  "rank_kr": 0,
+  "rank_jp": 0,
+  "pick_reason": "かき氷チェーン・ソルビンとのコラボ蒸し餅",
   "sweet": false,
   "img": "images/pizza-seolgi.jpg",
-  "rank": 0,
   "memo": "レンジで温めるだけ"
  },
  {
@@ -369,9 +416,12 @@ window.KR_ITEMS = [
   "date_label": "11/5発売",
   "tip": "GS25限定。栗入りのあんまん。",
   "note": "アンパンマンとのコラボ蒸しパン。",
+  "audience": "jp",
+  "rank_kr": 0,
+  "rank_jp": 0,
+  "pick_reason": "アンパンマンコラボの栗あんまん。GS25限定",
   "sweet": true,
   "img": "images/anpanman-hoppang.jpg",
-  "rank": 0,
   "memo": "寒い日にほかほか"
  },
  {
@@ -391,9 +441,12 @@ window.KR_ITEMS = [
   "date_label": "11/20発売",
   "tip": "辛いトンカツ＋甘いサラダの半分ずつ。肉入り検疫NG。",
   "note": "TOMORROW X TOGETHERコラボ。フォトカード付き。",
+  "audience": "jp",
+  "rank_kr": 0,
+  "rank_jp": 0,
+  "pick_reason": "TOMORROW X TOGETHERコラボのフォトカード付きサンド",
   "sweet": false,
   "img": "images/txt-sandwich.jpg",
-  "rank": 0,
   "memo": "ファンなら要チェック"
  },
  {
@@ -413,9 +466,12 @@ window.KR_ITEMS = [
   "date_label": "",
   "tip": "氷カップ＋バッカス＋サイダーの味を缶に。",
   "note": "炭酸の栄養ドリンク。カフェイン入り。",
+  "audience": "kr",
+  "rank_kr": 0,
+  "rank_jp": 0,
+  "pick_reason": "氷カップの味を缶に。韓国定番の炭酸ドリンク",
   "sweet": false,
   "img": "images/eolbaksa-zero.jpg",
-  "rank": 0,
   "memo": "氷カップの味を缶で"
  },
  {
@@ -435,9 +491,12 @@ window.KR_ITEMS = [
   "date_label": "",
   "tip": "甘じょっぱい味。お酒にもお土産にも。",
   "note": "個包装で配りやすい。",
+  "audience": "jp",
+  "rank_kr": 0,
+  "rank_jp": 0,
+  "pick_reason": "個包装で配りやすい、韓国土産の定番おやつ",
   "sweet": false,
   "img": "images/hbaf-honey-butter-almond.jpg",
-  "rank": 0,
   "memo": "おやつにもおつまみにも"
  },
  {
@@ -457,9 +516,12 @@ window.KR_ITEMS = [
   "date_label": "12/10発売",
   "tip": "日本直輸入の2層プリン。数量限定。",
   "note": "上はクリーム、下はカフェラテ味。",
+  "audience": "both",
+  "rank_kr": 0,
+  "rank_jp": 0,
+  "pick_reason": "日本直輸入の2層プリン。韓国でもヒット中のデザート",
   "sweet": true,
   "img": "images/ohayo-pudding-latte.jpg",
-  "rank": 0,
   "memo": "日本のプリンを韓国で"
  },
  {
@@ -478,10 +540,13 @@ window.KR_ITEMS = [
   "status": "新作",
   "date_label": "11/18発売",
   "tip": "ソン・シギョンの季節ビビンバ。麗水産コマク。",
-  "note": "貝入り。肉は不使用。",
+  "note": "貝入り。肉は不使用。シリーズ累計100万個超・セブンイレブンの弁当売上1位。",
+  "audience": "kr",
+  "rank_kr": 3,
+  "rank_jp": 0,
+  "pick_reason": "ソン・シギョンコラボ。100万個超えのセブン弁当",
   "sweet": false,
   "img": "images/sigyeong-cockle-bibimbap.jpg",
-  "rank": 0,
   "memo": "季節のビビンバ"
  },
  {
@@ -501,9 +566,12 @@ window.KR_ITEMS = [
   "date_label": "12/2発売",
   "tip": "おかず14品・591g。肉入り検疫NG。",
   "note": "既存の定食弁当の約2倍のおかず。",
+  "audience": "kr",
+  "rank_kr": 0,
+  "rank_jp": 0,
+  "pick_reason": "おかず14品・591gの大容量弁当",
   "sweet": false,
   "img": "images/sangdari-bento.jpg",
-  "rank": 0,
   "memo": "シェアしても足りる量"
  },
  {
@@ -523,9 +591,12 @@ window.KR_ITEMS = [
   "date_label": "12/16発売",
   "tip": "お湯を注ぐだけ。牛肉入り検疫NG。",
   "note": "凍結乾燥の牛肉・もやし・ねぎ入り。",
+  "audience": "kr",
+  "rank_kr": 0,
+  "rank_jp": 0,
+  "pick_reason": "シギョンピック第2弾。お湯を注ぐ牛肉カルグクス",
   "sweet": false,
   "img": "images/sigyeong-beef-noodle.jpg",
-  "rank": 0,
   "memo": "お湯を注ぐだけ"
  },
  {
@@ -545,9 +616,12 @@ window.KR_ITEMS = [
   "date_label": "11/25発売",
   "tip": "チポトレ香る辛口＋マヨ。2+1は12月末まで。",
   "note": "逆直輸入で話題の「ポックムノグリ」にマヨを追加。",
+  "audience": "jp",
+  "rank_kr": 0,
+  "rank_jp": 0,
+  "pick_reason": "逆直輸入で話題のポックムノグリにマヨをプラス",
   "sweet": false,
   "img": "images/nuguri-mayo-cup.jpg",
-  "rank": 0,
   "memo": "辛口＋マヨのやみつき"
  },
  {
@@ -567,9 +641,12 @@ window.KR_ITEMS = [
   "date_label": "12/8発売",
   "tip": "国産ロースの厚めカツ。肉入り検疫NG。",
   "note": "日本式カツサンドをコンビニで。",
+  "audience": "jp",
+  "rank_kr": 0,
+  "rank_jp": 0,
+  "pick_reason": "日本式カツサンドをコンビニで。国産ロース使用",
   "sweet": false,
   "img": "images/roskatsu-sando.jpg",
-  "rank": 0,
   "memo": "カツサンドをコンビニで"
  },
  {
@@ -589,9 +666,12 @@ window.KR_ITEMS = [
   "date_label": "10/27発売",
   "tip": "日本直輸入。別添えのカラメルをかけて。",
   "note": "北海道産生クリーム使用。",
+  "audience": "jp",
+  "rank_kr": 0,
+  "rank_jp": 0,
+  "pick_reason": "北海道産生クリームの日本直輸入プリン",
   "sweet": true,
   "img": "images/toraku-brulee.jpg",
-  "rank": 0,
   "memo": "食感が楽しいプリン"
  },
  {
@@ -611,9 +691,12 @@ window.KR_ITEMS = [
   "date_label": "9/29発売",
   "tip": "日本ロッテ直輸入。濃厚チョコ生クリーム。",
   "note": "生チョコパイの第2弾。累計150万個超。",
+  "audience": "both",
+  "rank_kr": 0,
+  "rank_jp": 0,
+  "pick_reason": "日本ロッテ直輸入の生チョコパイ。累計150万個超",
   "sweet": true,
   "img": "images/choco-pie-gateaux.jpg",
-  "rank": 0,
   "memo": "濃厚チョコのごほうび"
  },
  {
@@ -633,9 +716,12 @@ window.KR_ITEMS = [
   "date_label": "",
   "tip": "チーズ入りソーセージ。肉入り検疫NG。",
   "note": "2+1は2026年12月の公式掲載。",
+  "audience": "kr",
+  "rank_kr": 0,
+  "rank_jp": 0,
+  "pick_reason": "韓国で定番のチーズ入りソーセージ",
   "sweet": false,
   "img": "images/maxbong-cheese.jpg",
-  "rank": 0,
   "memo": "チーズ入りソーセージ"
  },
  {
@@ -655,9 +741,12 @@ window.KR_ITEMS = [
   "date_label": "",
   "tip": "いちご牛乳。1+1は2026年12月時点。",
   "note": "2026年12月のセブンイレブン1+1対象。",
+  "audience": "jp",
+  "rank_kr": 0,
+  "rank_jp": 0,
+  "pick_reason": "外国人に人気の韓国いちご牛乳。12月は1+1",
   "sweet": true,
   "img": "images/denmark-strawberry-milk.jpg",
-  "rank": 0,
   "memo": "いちご牛乳でひと休み"
  }
 ];
