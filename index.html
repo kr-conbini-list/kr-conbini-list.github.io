@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<meta name="theme-color" content="#FAF7F2" />
+<title>韓国コンビニ神リスト｜日本人のための韓国コンビニ30選</title>
+<meta name="description" content="韓国旅行で迷わない、韓国コンビニ人気30選の日本語ガイド。値段・辛さ・検疫NG・1+1/2+1がひと目でわかる。韓国語ワンタップコピー、店員さんに見せるカード、在庫照会（재고조회）の使い方つき。" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="ja_JP" />
+<meta property="og:site_name" content="韓国コンビニ神リスト" />
+<meta property="og:title" content="🇰🇷 韓国コンビニ神リスト｜日本人のための韓国コンビニ30選" />
+<meta property="og:description" content="値段・辛さ・検疫NG・韓国語コピーがひと目でわかる、韓国コンビニ人気30選の日本語ガイド。" />
+<meta property="og:url" content="https://kr-conbini-list.github.io/" />
+<meta property="og:image" content="https://kr-conbini-list.github.io/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="韓国コンビニ神リスト｜日本人のための韓国コンビニ30選" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="🇰🇷 韓国コンビニ神リスト｜日本人のための韓国コンビニ30選" />
+<meta name="twitter:description" content="値段・辛さ・検疫NG・韓国語コピーがひと目でわかる、韓国コンビニ人気30選の日本語ガイド。" />
+<meta name="twitter:image" content="https://kr-conbini-list.github.io/og-image.png" />
+<link rel="canonical" href="https://kr-conbini-list.github.io/" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%87%B0%F0%9F%87%B7%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800;900&family=Noto+Sans+KR:wght@500;700;900&display=swap" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  :root {
+    --cream: #FAF7F2;
+    --card: #ffffff;
+    --ink: #2f2b27;
+    --sub: #8d857b;
+    --line: #e9e3da;
+    --cu: #6b3fa0;
+    --gs25: #007aff;
+    --seven: #008057;
+    --pink: #ff5a79;
+    --pink-soft: #fff0f4;
+    --pink-line: #ffe0e7;
+    --danger: #e03131;
+    --danger-soft: #fff2f2;
+    --promo: #1c7ed6;
+    --promo-soft: #eaf4ff;
+    --amber: #b26a00;
+    --amber-soft: #fff7e6;
+  }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: "Noto Sans JP", "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", sans-serif;
+    background: var(--cream);
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+  }
+  .app { max-width: 480px; min-height: 100vh; margin: 0 auto; background: var(--cream); padding-bottom: 38px; }
+  button { font-family: inherit; cursor: pointer; }
+  button:focus:not(:focus-visible) { outline: none; }
+
+  /* ── Top bar ── */
+  .topbar { position: sticky; top: 0; z-index: 30; background: rgba(250,247,242,.96); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  .topbar-head { padding: 10px 14px 7px; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .title { font-size: 17px; font-weight: 900; letter-spacing: -.5px; line-height: 1.2; white-space: nowrap; min-width: 0; }
+  .title small { display: block; font-size: 9.8px; font-weight: 600; color: var(--sub); letter-spacing: 0; margin-top: 3px; white-space: nowrap; }
+  .rate { flex: none; font-size: 9.5px; font-weight: 800; color: #1864ab; background: #f1f7fd; border: 1px solid #dbe9f7; border-radius: 999px; padding: 4px 7px; line-height: 1.15; text-align: center; white-space: nowrap; }
+  .rate small { display: block; font-size: 8.5px; font-weight: 600; color: #6b8fb5; }
+  .tabs { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 5px; padding: 0 12px 9px; }
+  .tab { height: 36px; border: 1.5px solid #e4ddd3; border-radius: 11px; background: #fff; font-size: 11.5px; font-weight: 900; color: #6f665b; display: flex; align-items: center; justify-content: center; gap: 4px; white-space: nowrap; padding: 0 2px; letter-spacing: -.3px; transition: all .15s; }
+  .tab.active { background: var(--ink); border-color: var(--ink); color: #fff; }
+  .tab .cnt { font-size: 10px; font-weight: 900; color: #d6336c; }
+  .tab.active .cnt { color: #ffc2d0; }
+
+  /* ── Filters ── */
+  .filters { padding: 9px 14px 8px; border-bottom: 1px solid var(--line); }
+  .brandtabs { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 5px; }
+  .bt { height: 36px; border-radius: 10px; border: 1.5px solid #e4ddd3; background: #fff; font-size: 11.5px; font-weight: 900; color: #7b7369; letter-spacing: -.2px; white-space: nowrap; }
+  .bt[data-brand="CU"] { color: var(--cu); border-color: #d8c7ee; background: #f7f2fc; }
+  .bt[data-brand="GS25"] { color: var(--gs25); border-color: #bfe0ff; background: #f1f8ff; }
+  .bt[data-brand="7-ELEVEN"] { color: var(--seven); border-color: #b0e0cd; background: #f0faf6; }
+  .bt[data-brand="CU"].active { background: var(--cu); border-color: var(--cu); color: #fff; }
+  .bt[data-brand="GS25"].active { background: var(--gs25); border-color: var(--gs25); color: #fff; }
+  .bt[data-brand="7-ELEVEN"].active { background: var(--seven); border-color: var(--seven); color: #fff; }
+  .bt[data-brand="ALL"].active { background: var(--ink); border-color: var(--ink); color: #fff; }
+
+  .searchbox { margin-top: 7px; display: flex; align-items: center; gap: 6px; height: 36px; border: 1.5px solid #e4ddd3; border-radius: 11px; background: #fff; padding: 0 9px; }
+  .searchbox:focus-within { border-color: #c9b8e6; box-shadow: 0 0 0 2px rgba(107,63,160,.08); }
+  .searchbox .ic { flex: none; font-size: 12px; color: #a59d92; line-height: 1; }
+  .searchbox input { flex: 1; min-width: 0; border: none; outline: none; background: transparent; font-family: inherit; font-size: 12.5px; font-weight: 700; color: var(--ink); padding: 0; }
+  .searchbox input::placeholder { color: #b3aba0; font-weight: 600; }
+  .searchbox .clear { flex: none; display: none; align-items: center; justify-content: center; width: 20px; height: 20px; border-radius: 50%; border: none; background: #f1ede6; color: #7b7369; font-size: 10px; font-weight: 900; padding: 0; line-height: 1; }
+  .searchbox.has-val .clear { display: flex; }
+
+  .cat-row { display: flex; gap: 5px; margin-top: 7px; overflow-x: auto; scrollbar-width: none; padding-bottom: 1px; }
+  .cat-row::-webkit-scrollbar { display: none; }
+  .cat-chip { flex: none; height: 27px; padding: 0 10px; border-radius: 999px; border: 1px solid #e4ddd3; background: #fff; font-size: 10.5px; font-weight: 700; color: #7b7369; white-space: nowrap; }
+  .cat-chip.active { background: var(--pink-soft); border-color: var(--pink-line); color: #d6336c; font-weight: 800; }
+
+  .count-row { display: flex; align-items: center; justify-content: space-between; margin-top: 7px; font-size: 10px; color: var(--sub); font-weight: 600; }
+  .count-row b { color: var(--ink); font-weight: 800; }
+
+  /* ── Card grid (D案) ── */
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px; padding: 12px 14px 4px; }
+  .card { min-width: 0; background: var(--card); border-radius: 16px; padding: 8px 8px 10px; box-shadow: 0 1px 2px rgba(47,43,39,.05); display: flex; flex-direction: column; cursor: pointer; transition: transform .12s; }
+  .card:active { transform: scale(.985); }
+  .thumb { position: relative; width: 100%; aspect-ratio: 1 / 1; border-radius: 12px; background: #f7f4ef; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+  .thumb img { width: 100%; height: 100%; object-fit: contain; }
+  .medal { position: absolute; top: 6px; left: 6px; height: 22px; padding: 0 7px; border-radius: 999px; display: inline-flex; align-items: center; gap: 2px; font-size: 10px; font-weight: 900; box-shadow: 0 1px 6px rgba(0,0,0,.12); white-space: nowrap; }
+  .medal.m1 { color: #8a5c00; background: linear-gradient(135deg,#fff8dc,#ffe066); }
+  .medal.m2 { color: #5b6570; background: linear-gradient(135deg,#fafbfc,#e2e6ea); }
+  .medal.m3 { color: #8a4b1d; background: linear-gradient(135deg,#fff1e6,#ffcfa8); }
+  .clip { position: absolute; top: 6px; right: 6px; height: 22px; padding: 0 7px; border-radius: 999px; border: none; background: rgba(255,255,255,.95); font-size: 9px; font-weight: 800; color: #7b7369; box-shadow: 0 1px 6px rgba(0,0,0,.1); white-space: nowrap; }
+  .clip.on { background: var(--pink); color: #fff; }
+  .brand-tag { position: absolute; left: 6px; bottom: 6px; height: 18px; padding: 0 6px; border-radius: 6px; font-size: 8.5px; font-weight: 900; color: #fff; display: inline-flex; align-items: center; box-shadow: 0 1px 4px rgba(0,0,0,.12); letter-spacing: .1px; }
+  .brand-tag.CU { background: var(--cu); }
+  .brand-tag.GS25 { background: var(--gs25); }
+  .brand-tag.SEVEN { background: var(--seven); }
+
+  .name { margin-top: 8px; font-size: 12.3px; font-weight: 800; line-height: 1.35; word-break: keep-all; overflow-wrap: break-word; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 33px; color: var(--ink); }
+  .price { margin-top: 5px; display: flex; align-items: baseline; gap: 4px; flex-wrap: wrap; }
+  .price b { font-size: 15px; font-weight: 900; letter-spacing: -.35px; }
+  .price i { font-style: normal; color: #c9c1b7; font-weight: 700; font-size: 11px; }
+  .price span { font-size: 11px; font-weight: 800; color: #6f665b; }
+  .tags { margin-top: 4px; font-size: 10px; font-weight: 700; color: #7b7369; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-height: 14px; }
+  .tags .q { color: #e03131; }
+  .copy { margin-top: 8px; width: 100%; height: 30px; border-radius: 9px; border: 1px solid #ffe0e7; background: var(--pink-soft); color: #d6336c; font-size: 10px; font-weight: 800; display: flex; align-items: center; justify-content: center; gap: 4px; }
+  .copy:active { transform: scale(.97); }
+  .copy.copied { background: #e6fcf5; border-color: #96f2d7; color: #087f5b; }
+
+  /* ── Empty state ── */
+  .empty { margin: 8px 0; padding: 26px 16px; background: #fff; border-radius: 16px; border: 1px dashed #ddd4c7; text-align: center; }
+  .empty .ic { font-size: 26px; line-height: 1; }
+  .empty b { display: block; margin-top: 9px; font-size: 13px; font-weight: 900; }
+  .empty p { margin: 5px 0 0; font-size: 11px; font-weight: 600; color: var(--sub); line-height: 1.6; }
+  .empty .btn-go { margin-top: 12px; height: 32px; padding: 0 14px; border-radius: 999px; border: 1.5px solid var(--ink); background: var(--ink); color: #fff; font-size: 11px; font-weight: 800; }
+
+  /* ── Clip view ── */
+  .clip-head { padding: 14px 16px 0; display: flex; align-items: baseline; justify-content: space-between; }
+  .clip-head h2 { margin: 0; font-size: 15.5px; font-weight: 900; letter-spacing: -.3px; }
+  .clip-head span { font-size: 10.5px; font-weight: 700; color: var(--sub); }
+  .clip-note { margin: 10px 16px 0; font-size: 9.5px; color: #a59d92; line-height: 1.6; }
+
+  /* ── Affiliate (PR) ── */
+  .affiliate { margin: 16px 14px 0; border: 1px dashed #d9d1c5; border-radius: 12px; padding: 8px 10px; background: #fffdf9; display: flex; align-items: center; gap: 8px; }
+  .affiliate .pr { font-size: 8.5px; font-weight: 900; color: #fff; background: #a59d92; border-radius: 4px; padding: 2px 4px; flex: none; }
+  .affiliate .af-main { flex: 1; min-width: 0; font-size: 10px; font-weight: 800; color: #5d554c; line-height: 1.3; }
+  .affiliate .af-main small { display: block; font-size: 9px; font-weight: 600; color: #a59d92; }
+  .affiliate .af-chips { display: flex; gap: 4px; flex: none; }
+  .af-chip { display: inline-flex; align-items: center; text-decoration: none; border: 1px solid #e4ddd3; background: #fff; color: #7b7369; font-size: 9px; font-weight: 800; padding: 4px 6px; border-radius: 7px; }
+  .af-chip:active { transform: scale(.97); }
+
+  /* ── Footer ── */
+  .foot { margin: 14px 16px 0; font-size: 9.5px; color: #a59d92; line-height: 1.7; }
+  .foot b { color: #7b7369; }
+
+  /* ── Stock guide ── */
+  .stock { padding: 14px 14px 10px; }
+  .stock h1 { font-size: 19px; font-weight: 900; margin: 0 0 3px; letter-spacing: -.3px; }
+  .stock .lead { font-size: 11.5px; color: var(--sub); font-weight: 600; margin: 0 0 12px; }
+  .steps { display: flex; flex-direction: column; gap: 0; border: 1px solid var(--line); border-radius: 16px; padding: 4px 12px; background: #fff; }
+  .step { display: flex; gap: 10px; padding: 10px 0; position: relative; }
+  .step + .step { border-top: 1px solid #f1ede6; }
+  .step .num { flex: none; width: 22px; height: 22px; border-radius: 50%; background: var(--pink); color: #fff; font-size: 11px; font-weight: 900; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+  .step b { display: block; font-size: 12.5px; font-weight: 800; line-height: 1.3; }
+  .step span { display: block; font-size: 10.5px; color: var(--sub); line-height: 1.45; margin-top: 2px; font-weight: 500; }
+  .sec-title { font-size: 13px; font-weight: 900; margin: 18px 0 8px; display: flex; align-items: center; gap: 6px; }
+  .sec-title small { font-size: 10px; font-weight: 600; color: var(--sub); }
+  .app-card { border: 1px solid var(--line); border-radius: 16px; padding: 11px 12px; margin-bottom: 8px; background: #fff; }
+  .app-head { display: flex; align-items: center; gap: 6px; }
+  .brand-chip { flex: none; font-size: 9px; font-weight: 900; color: #fff; padding: 3px 6px; border-radius: 5px; line-height: 1; }
+  .brand-chip.CU { background: var(--cu); } .brand-chip.GS25 { background: var(--gs25); } .brand-chip.SEVEN { background: var(--seven); }
+  .app-name { font-size: 13px; font-weight: 900; }
+  .app-kr { font-size: 10.5px; color: var(--sub); font-weight: 700; margin-left: auto; }
+  .app-card ul { margin: 7px 0 0; padding: 0; list-style: none; }
+  .app-card li { font-size: 10.8px; line-height: 1.5; color: #3d444c; padding-left: 13px; position: relative; font-weight: 500; }
+  .app-card li + li { margin-top: 3px; }
+  .app-card li::before { content: "✓"; position: absolute; left: 0; top: 0; color: #12b886; font-weight: 900; font-size: 10px; }
+  .app-card li.caution { color: #8a5a00; background: var(--amber-soft); border-radius: 7px; padding: 6px 8px 6px 20px; margin-top: 6px; }
+  .app-card li.caution::before { content: "!"; left: 7px; top: 7px; color: var(--amber); }
+  .app-links { display: flex; gap: 6px; margin-top: 8px; }
+  .store-link { flex: 1; height: 30px; border-radius: 8px; border: 1px solid #e4ddd3; background: #fbf9f5; color: #4a443d; font-size: 10px; font-weight: 800; display: flex; align-items: center; justify-content: center; gap: 4px; text-decoration: none; }
+  .store-link:active { transform: scale(.98); }
+  .phrase-list { border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: #fff; }
+  .phrase-row { display: flex; align-items: center; gap: 10px; padding: 9px 12px; cursor: pointer; }
+  .phrase-row + .phrase-row { border-top: 1px solid #f1ede6; }
+  .phrase-row .kr { font-family: "Noto Sans KR", sans-serif; font-size: 14.5px; font-weight: 800; letter-spacing: -.2px; min-width: 118px; }
+  .phrase-row .jp { font-size: 10.5px; color: var(--sub); font-weight: 600; flex: 1; line-height: 1.35; }
+  .phrase-row .cp { flex: none; font-size: 9px; font-weight: 800; color: #d6336c; background: var(--pink-soft); border: 1px solid var(--pink-line); border-radius: 6px; padding: 3px 6px; }
+  .stock-note { font-size: 10px; color: var(--sub); line-height: 1.6; margin: 12px 2px 0; }
+  .stock-note a { color: #1864ab; font-weight: 700; text-decoration: none; }
+
+  /* ── Detail modal ── */
+  .overlay { position: fixed; inset: 0; z-index: 60; background: rgba(30,26,22,.5); display: none; align-items: flex-end; justify-content: center; }
+  .overlay.open { display: flex; }
+  .sheet { width: 100%; max-width: 480px; max-height: 92vh; overflow-y: auto; background: #fff; border-radius: 22px 22px 0 0; padding: 10px 16px 20px; position: relative; animation: up .18s ease-out; }
+  @keyframes up { from { transform: translateY(24px); opacity: .6; } to { transform: translateY(0); opacity: 1; } }
+  .sheet .grab { width: 38px; height: 4px; border-radius: 2px; background: #e4ddd3; margin: 0 auto 10px; }
+  .sheet-close { position: absolute; top: 10px; right: 12px; width: 30px; height: 30px; border-radius: 50%; border: none; background: #f4efe8; color: #6f665b; font-size: 14px; font-weight: 800; line-height: 1; z-index: 2; }
+  .d-top { display: flex; gap: 12px; align-items: flex-start; margin-top: 16px; }
+  .d-thumb { flex: none; width: 128px; height: 128px; border-radius: 14px; background: #f7f4ef; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+  .d-thumb img { width: 100%; height: 100%; object-fit: contain; }
+  .d-info { flex: 1; min-width: 0; }
+  .d-brandline { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+  .d-brand { font-size: 9.5px; font-weight: 900; color: #fff; padding: 3px 6px; border-radius: 5px; }
+  .d-brand.CU { background: var(--cu); } .d-brand.GS25 { background: var(--gs25); } .d-brand.SEVEN { background: var(--seven); }
+  .d-cat { font-size: 9.5px; font-weight: 700; color: var(--sub); }
+  .d-clip { margin-left: auto; height: 24px; padding: 0 8px; border-radius: 999px; border: 1px solid var(--pink-line); background: var(--pink-soft); color: #d6336c; font-size: 9.5px; font-weight: 900; white-space: nowrap; }
+  .d-clip.on { background: var(--pink); border-color: var(--pink); color: #fff; }
+  .d-name { margin: 6px 0 0; font-size: 15.5px; font-weight: 900; line-height: 1.3; letter-spacing: -.2px; word-break: keep-all; overflow-wrap: break-word; }
+  .d-price { margin-top: 6px; display: flex; align-items: baseline; gap: 5px; }
+  .d-price b { font-size: 19px; font-weight: 900; letter-spacing: -.4px; }
+  .d-price i { font-style: normal; color: #c9c1b7; font-weight: 700; font-size: 12px; }
+  .d-price span { font-size: 12px; font-weight: 800; color: #6f665b; }
+  .d-tags { margin-top: 6px; display: flex; gap: 4px; flex-wrap: wrap; }
+  .d-tags .tag { display: inline-flex; align-items: center; height: 20px; padding: 0 6px; border-radius: 6px; font-size: 9.5px; font-weight: 800; line-height: 1; white-space: nowrap; }
+  .d-tags .tag.cat { background: #f4efe8; color: #6f665b; }
+  .d-tags .tag.spicy { background: #fff0e6; color: #d9480f; }
+  .d-tags .tag.promo { background: var(--promo-soft); color: var(--promo); }
+  .d-tags .tag.quar { background: var(--danger-soft); color: var(--danger); }
+  .d-kr { margin-top: 12px; border: 1.5px solid var(--pink-line); background: var(--pink-soft); border-radius: 12px; padding: 10px 12px; }
+  .d-kr .lab { font-size: 9px; font-weight: 800; color: #c2255c; letter-spacing: .2px; }
+  .d-kr .kr { font-family: "Noto Sans KR", sans-serif; font-size: 19px; font-weight: 900; letter-spacing: -.3px; line-height: 1.3; margin-top: 2px; word-break: keep-all; overflow-wrap: break-word; }
+  .d-tip { margin-top: 11px; padding: 8px 10px; border-left: 3px solid var(--pink); background: #fbf9f5; border-radius: 0 8px 8px 0; font-size: 11.5px; font-weight: 700; line-height: 1.45; }
+  .d-note { margin-top: 7px; font-size: 10px; color: var(--sub); line-height: 1.5; }
+  .d-warn { margin-top: 9px; background: var(--danger-soft); border: 1px solid #ffc9c9; border-radius: 10px; padding: 8px 10px; font-size: 10.5px; font-weight: 700; color: #c92a2a; line-height: 1.45; }
+  .d-actions { margin-top: 12px; display: grid; grid-template-columns: 1.2fr 1fr; gap: 7px; }
+  .btn-primary { height: 44px; border-radius: 12px; border: none; background: var(--pink); color: #fff; font-size: 13px; font-weight: 900; display: flex; align-items: center; justify-content: center; gap: 5px; box-shadow: 0 4px 12px rgba(255,90,121,.28); }
+  .btn-primary:active { transform: scale(.98); }
+  .btn-primary.copied { background: #12b886; box-shadow: 0 4px 12px rgba(18,184,134,.28); }
+  .btn-dark { height: 44px; border-radius: 12px; border: none; background: var(--ink); color: #fff; font-size: 12.5px; font-weight: 900; display: flex; align-items: center; justify-content: center; gap: 5px; }
+  .btn-dark:active { transform: scale(.98); }
+  .d-map { margin-top: 8px; display: flex; align-items: center; justify-content: center; gap: 4px; height: 36px; border-radius: 10px; border: 1px solid #dbe9f7; background: #f1f7fd; color: #1864ab; font-size: 11px; font-weight: 800; text-decoration: none; }
+
+  /* ── Clerk card ── */
+  .clerk { position: fixed; inset: 0; z-index: 80; background: #fff; display: none; flex-direction: column; align-items: center; justify-content: center; padding: 22px 18px; text-align: center; }
+  .clerk.open { display: flex; }
+  .clerk .hint { font-size: 11px; font-weight: 700; color: var(--sub); letter-spacing: .2px; }
+  .clerk .phrase { font-family: "Noto Sans KR", sans-serif; font-size: 46px; font-weight: 900; letter-spacing: -1px; line-height: 1.15; margin-top: 12px; color: #111; word-break: keep-all; }
+  .clerk .phrase-jp { font-size: 13px; font-weight: 700; color: var(--sub); margin-top: 5px; }
+  .clerk .c-thumb { width: 150px; height: 150px; border-radius: 16px; background: #f7f4ef; margin-top: 16px; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+  .clerk .c-thumb img { width: 100%; height: 100%; object-fit: contain; }
+  .clerk .c-name { font-family: "Noto Sans KR", sans-serif; font-size: 24px; font-weight: 900; letter-spacing: -.4px; margin-top: 12px; line-height: 1.25; word-break: keep-all; overflow-wrap: break-word; max-width: 320px; }
+  .clerk .c-price { font-size: 14px; font-weight: 800; color: var(--sub); margin-top: 5px; }
+  .clerk .c-toggle { display: flex; gap: 6px; margin-top: 18px; }
+  .clerk .c-toggle button { height: 34px; padding: 0 13px; border-radius: 999px; border: 1.5px solid #e4ddd3; background: #fff; font-family: "Noto Sans KR", sans-serif; font-size: 12px; font-weight: 800; color: #5d554c; }
+  .clerk .c-toggle button.active { background: var(--ink); border-color: var(--ink); color: #fff; }
+  .clerk .c-close { margin-top: 16px; height: 40px; padding: 0 24px; border-radius: 12px; border: none; background: #f4efe8; color: #4a443d; font-size: 12.5px; font-weight: 800; }
+
+  /* ── Toast ── */
+  .kr-toast { position: fixed; left: 50%; bottom: 28px; transform: translate(-50%, 10px); z-index: 120; background: var(--ink); color: #fff; font-size: 12px; font-weight: 800; padding: 9px 15px; border-radius: 999px; opacity: 0; pointer-events: none; transition: all .2s; white-space: nowrap; box-shadow: 0 6px 20px rgba(0,0,0,.18); }
+  .kr-toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+  .hidden { display: none !important; }
+
+  @media (max-width: 350px) {
+    .topbar-head { padding: 9px 11px 6px; }
+    .title { font-size: 15px; }
+    .rate { font-size: 9px; padding: 3px 6px; }
+    .tabs { padding: 0 10px 8px; gap: 4px; }
+    .tab { font-size: 10.5px; gap: 2px; }
+    .filters { padding: 8px 11px 7px; }
+    .grid { padding: 10px 11px 4px; gap: 9px; }
+  }
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="topbar-head">
+      <div class="title"><span>🇰🇷 韓国コンビニ神リスト</span><small>日本人のための韓国コンビニ30選</small></div>
+      <div class="rate">1,000₩ ≒ 約120円<small>目安・2026.12</small></div>
+    </div>
+    <nav class="tabs" id="mainTabs" aria-label="メインメニュー">
+      <button class="tab active" id="tab-list" data-tab="list">🛍️ 商品リスト</button>
+      <button class="tab" id="tab-stock" data-tab="stock">📱 在庫検索</button>
+      <button class="tab" id="tab-clip" data-tab="clip"><span>♡ クリップ (<span class="cnt" id="tabClipCount">0</span>)</span></button>
+    </nav>
+  </header>
+
+  <!-- ============ LIST VIEW ============ -->
+  <main id="view-list">
+    <div class="filters">
+      <div class="brandtabs" id="brandTabs" role="tablist" aria-label="ブランド">
+        <button class="bt active" data-brand="ALL">すべて</button>
+        <button class="bt" data-brand="CU">CU</button>
+        <button class="bt" data-brand="GS25">GS25</button>
+        <button class="bt" data-brand="7-ELEVEN">セブン</button>
+      </div>
+      <div class="searchbox" id="searchBox">
+        <span class="ic" aria-hidden="true">🔍</span>
+        <input id="searchInput" type="text" inputmode="search" enterkeyhint="search" autocomplete="off" placeholder="韓国語・日本語検索" aria-label="韓国語・日本語検索" />
+        <button class="clear" id="searchClear" type="button" aria-label="検索をクリア">✕</button>
+      </div>
+      <div class="cat-row" id="catRow" aria-label="カテゴリ">
+        <button class="cat-chip active" data-cat="ALL">すべて</button>
+        <button class="cat-chip" data-cat="定番">定番</button>
+        <button class="cat-chip" data-cat="新作">新作</button>
+        <button class="cat-chip" data-cat="お菓子">お菓子</button>
+        <button class="cat-chip" data-cat="ドリンク">ドリンク</button>
+        <button class="cat-chip" data-cat="ラーメン">ラーメン</button>
+        <button class="cat-chip" data-cat="おつまみ">おつまみ</button>
+        <button class="cat-chip" data-cat="冷蔵">冷蔵</button>
+      </div>
+      <div class="count-row"><span id="countText">全<b>30</b>件を表示中</span><span>価格は店舗・時期で変わります</span></div>
+    </div>
+
+    <div class="grid" id="listRoot"></div>
+
+    <div class="affiliate" id="affiliate">
+      <span class="pr">PR</span>
+      <div class="af-main">おすすめ予約・eSIM<small>準備中（アフィリエイト枠）</small></div>
+      <div class="af-chips">
+        <a class="af-chip" href="#" data-af="Creatrip">Creatrip</a>
+        <a class="af-chip" href="#" data-af="Klook">Klook</a>
+        <a class="af-chip" href="#" data-af="eSIM">eSIM</a>
+      </div>
+    </div>
+
+    <div class="foot">
+      <b>価格・在庫について</b>：2026年12月時点の各コンビニ公式情報・発表をもとにした目安です。価格は店舗・時期で変わります。円換算は1,000ウォン≒約120円（2026年12月時点の目安）で計算しています。<br />
+      <b>検疫NG</b>：肉（ソーセージ・ハム・牛肉・豚肉・鶏肉など）を含む商品は日本への持ち込みが禁止されています。韓国で食べきってください。<br />
+      <b>順位</b>：🥇🥈🥉は各コンビニの外国人購入ランキングをもとにした編集部の目安です。<br />
+      写真：各コンビニ公式サイト・発表資料・K-COMBO／편의점도감掲載の商品画像。
+    </div>
+  </main>
+
+  <!-- ============ STOCK GUIDE VIEW ============ -->
+  <main id="view-stock" class="hidden">
+    <div class="stock">
+      <h1>📱 在庫検索ガイド</h1>
+      <p class="lead">韓国語が打てなくても大丈夫。コピーして、貼るだけ。</p>
+
+      <div class="steps">
+        <div class="step"><div class="num">1</div><div><b>商品カードの「韓国語コピー」をタップ</b><span>商品名の韓国語がコピーされます。</span></div></div>
+        <div class="step"><div class="num">2</div><div><b>アプリの検索・在庫照会（재고조회）に貼り付け</b><span>検索欄を長押し →「貼り付け」。または「재고조회／재고찾기」画面の検索欄に貼ります。</span></div></div>
+        <div class="step"><div class="num">3</div><div><b>地図で在庫のある店舗を確認</b><span>緑の数字＝在庫あり、グレーの「0」＝在庫なし。数字は目安です。</span></div></div>
+        <div class="step"><div class="num">4</div><div><b>NAVER Mapで移動</b><span>店舗名をタップして、NAVER Mapで道順を確認します。</span></div></div>
+      </div>
+
+      <div class="sec-title">使うアプリ <small>公式ストアへのリンク（2026年12月確認）</small></div>
+
+      <div class="app-card">
+        <div class="app-head">
+          <span class="brand-chip CU">CU</span>
+          <span class="app-name">ポケットCU</span>
+          <span class="app-kr">포켓CU</span>
+        </div>
+        <ul>
+          <li>「在庫照会（재고조회）」で一般商品の在庫を確認できます（会員登録なしでOK）。</li>
+          <li>お酒・たばこは対象外。たばこはアプリでも購入できません。</li>
+          <li class="caution">2026年11月時点で、ポケットCUのモバイルWeb版は終了し、アプリ専用になりました。アプリのバージョンによってはログインを求められる場合があります。</li>
+        </ul>
+        <div class="app-links">
+          <a class="store-link" href="https://play.google.com/store/apps/details?id=com.bgfcu.membership" target="_blank" rel="noopener">▶ Google Play</a>
+          <a class="store-link" href="https://apps.apple.com/kr/app/id573144133" target="_blank" rel="noopener">🍎 App Store</a>
+        </div>
+      </div>
+
+      <div class="app-card">
+        <div class="app-head">
+          <span class="brand-chip GS25">GS25</span>
+          <span class="app-name">ウリドンネGS</span>
+          <span class="app-kr">우리동네GS</span>
+        </div>
+        <ul>
+          <li>「商品探し（상품찾기／재고찾기）」で店舗ごとの在庫を確認できます。</li>
+          <li>ログインはKakao・NAVER・Appleなどの簡単ログインに対応。</li>
+          <li class="caution">2026年2月ごろのGoogle Playレビューに「再インストール後にログインを求められた」との報告があります。公式にログイン不要との明記はないため、ログイン画面が出たら簡単ログインで進んでください。</li>
+          <li class="caution">アプリの在庫は実際の店舗と最大5〜10分ずれることがあり、他の人の予約分は在庫から引かれます。</li>
+        </ul>
+        <div class="app-links">
+          <a class="store-link" href="https://play.google.com/store/apps/details?id=com.gsr.gs25" target="_blank" rel="noopener">▶ Google Play</a>
+          <a class="store-link" href="https://apps.apple.com/kr/app/id426644449" target="_blank" rel="noopener">🍎 App Store</a>
+        </div>
+      </div>
+
+      <div class="app-card">
+        <div class="app-head">
+          <span class="brand-chip SEVEN">7-ELEVEN</span>
+          <span class="app-name">セブン-イレブン</span>
+          <span class="app-kr">세븐일레븐</span>
+        </div>
+        <ul>
+          <li>「재고찾기（在庫探し）」で全国のセブン-イレブンの在庫を確認できます。</li>
+          <li>利用にはログインが必要です（L.POINT・NAVER・Kakaoで登録可）。</li>
+          <li class="caution">お酒・ワインなどは年齢確認（본인인증）が必要です。</li>
+        </ul>
+        <div class="app-links">
+          <a class="store-link" href="https://play.google.com/store/apps/details?id=kr.co.kork7app" target="_blank" rel="noopener">▶ Google Play</a>
+          <a class="store-link" href="https://apps.apple.com/kr/app/id1253773772" target="_blank" rel="noopener">🍎 App Store</a>
+        </div>
+      </div>
+
+      <div class="sec-title">おぼえておきたい韓国語 <small>タップでコピー</small></div>
+      <div class="phrase-list" id="phraseList">
+        <div class="phrase-row" data-copy="재고"><span class="kr">재고</span><span class="jp">在庫。「재고 있어요?」＝ありますか？</span><span class="cp">コピー</span></div>
+        <div class="phrase-row" data-copy="품절"><span class="kr">품절</span><span class="jp">品切れ。「품절이에요?」＝売り切れですか？</span><span class="cp">コピー</span></div>
+        <div class="phrase-row" data-copy="입고"><span class="kr">입고</span><span class="jp">入荷。「입고됐어요?」＝入荷しましたか？</span><span class="cp">コピー</span></div>
+        <div class="phrase-row" data-copy="1+1"><span class="kr">1+1</span><span class="jp">1つ買うと1つもらえる（1+1）</span><span class="cp">コピー</span></div>
+        <div class="phrase-row" data-copy="2+1"><span class="kr">2+1</span><span class="jp">2つ買うと1つもらえる（2+1）</span><span class="cp">コピー</span></div>
+        <div class="phrase-row" data-copy="봉투 주세요"><span class="kr">봉투 주세요</span><span class="jp">袋をください</span><span class="cp">コピー</span></div>
+      </div>
+
+      <p class="stock-note">
+        在庫・価格は店舗や時間で変わります。アプリの表示は目安で、商品を確保するものではありません。<br />
+        地図：<a href="https://map.naver.com/" target="_blank" rel="noopener">NAVER Map</a> ／ 店舗検索：<a href="https://cu.bgfretail.com/" target="_blank" rel="noopener">CU</a>・<a href="https://gs25.gsretail.com/" target="_blank" rel="noopener">GS25</a>・<a href="https://www.7-eleven.co.kr/" target="_blank" rel="noopener">7-ELEVEN</a>
+      </p>
+    </div>
+  </main>
+
+  <!-- ============ CLIP VIEW ============ -->
+  <main id="view-clip" class="hidden">
+    <div class="clip-head">
+      <h2>♡ クリップした商品</h2>
+      <span id="clipCountText">0件</span>
+    </div>
+    <div class="grid" id="clipRoot"></div>
+    <p class="clip-note">♡ を押した商品は、この端末のブラウザに保存されます。お気に入りをまとめておくと、お店で探すときに便利です。</p>
+  </main>
+</div>
+
+<!-- ============ DETAIL MODAL ============ -->
+<div class="overlay" id="detailOverlay">
+  <div class="sheet" id="detailSheet" role="dialog" aria-modal="true" aria-label="商品詳細"></div>
+</div>
+
+<!-- ============ CLERK CARD ============ -->
+<div class="clerk" id="clerk">
+  <div class="hint">この画面を店員さんに見せてください</div>
+  <div class="phrase" id="clerkPhrase">이거 있어요?</div>
+  <div class="phrase-jp" id="clerkPhraseJp">これ、ありますか？</div>
+  <div class="c-thumb"><img id="clerkImg" alt="" /></div>
+  <div class="c-name" id="clerkName"></div>
+  <div class="c-price" id="clerkPrice"></div>
+  <div class="c-toggle">
+    <button data-ph="ask" class="active">이거 있어요?</button>
+    <button data-ph="bag">봉투 주세요</button>
+  </div>
+  <button class="c-close" id="clerkClose">閉じる</button>
+</div>
+
+<div class="kr-toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="data.js"></script>
+<script>
+(function(){
+  const ITEMS = window.KR_ITEMS || [];
+  const H = window.KR_HELP;
+  const BRAND_FULL = { 'CU': 'CU', 'GS25': 'GS25', '7-ELEVEN': 'セブン-イレブン' };
+  const BRAND_SHORT = { 'CU': 'CU', 'GS25': 'GS25', '7-ELEVEN': 'セブン' };
+  const BRAND_CLASS = { 'CU': 'CU', 'GS25': 'GS25', '7-ELEVEN': 'SEVEN' };
+  const CLIP_KEY = 'kr-conbini-jp-clips-v1';
+  const state = { tab: 'list', brand: 'ALL', cat: 'ALL', q: '' };
+  let clerkSlug = null;
+  let clips = loadClips();
+
+  const esc = H.esc;
+  const won = H.won;
+  const yen = H.yen;
+
+  /* ── clips (localStorage) ── */
+  function loadClips(){
+    try {
+      const raw = localStorage.getItem(CLIP_KEY);
+      const arr = raw ? JSON.parse(raw) : [];
+      if (!Array.isArray(arr)) return new Set();
+      const valid = new Set(ITEMS.map(i => i.slug));
+      return new Set(arr.filter(s => typeof s === 'string' && valid.has(s)));
+    } catch (e) { return new Set(); }
+  }
+  function saveClips(){
+    try { localStorage.setItem(CLIP_KEY, JSON.stringify(Array.from(clips))); } catch (e) {}
+  }
+  function updateClipCount(){
+    document.getElementById('tabClipCount').textContent = String(clips.size);
+  }
+
+  /* ── search normalize (katakana → hiragana) ── */
+  function toHira(s){
+    return String(s).toLowerCase().replace(/[\u30a1-\u30f6]/g, c => String.fromCharCode(c.charCodeAt(0) - 0x60));
+  }
+
+  function filtered(){
+    const terms = toHira(state.q.trim()).split(/\s+/).filter(Boolean);
+    return ITEMS.filter(it => {
+      if (state.brand !== 'ALL' && it.brand !== state.brand) return false;
+      if (state.cat !== 'ALL' && !(it.cats || []).includes(state.cat)) return false;
+      if (terms.length) {
+        const hay = toHira([
+          it.name_ja, it.name_ko, (it.cats || []).join(' '),
+          BRAND_FULL[it.brand], BRAND_SHORT[it.brand], it.tip || '', it.note || ''
+        ].join(' '));
+        if (!terms.every(t => hay.includes(t))) return false;
+      }
+      return true;
+    }).sort((a, b) => (a.rank || 99) - (b.rank || 99));
+  }
+
+  /* ── card ── */
+  function cardHTML(it){
+    const on = clips.has(it.slug);
+    const medal = it.rank ? `<span class="medal m${it.rank}">${it.rank === 1 ? '🥇' : it.rank === 2 ? '🥈' : '🥉'} ${it.rank}位</span>` : '';
+    const tags = H.hashtags(it).map(t => t === '#検疫NG' ? `<span class="q">${t}</span>` : t).join(' ');
+    return `<article class="card" data-slug="${it.slug}">
+      <div class="thumb">
+        <img src="${it.img}" alt="${esc(it.name_ja)}" draggable="false" />
+        ${medal}
+        <button class="clip ${on ? 'on' : ''}" data-clip="${it.slug}" aria-label="クリップに保存" aria-pressed="${on}">${on ? '♥ クリップ済' : '♡ クリップ'}</button>
+        <span class="brand-tag ${BRAND_CLASS[it.brand]}">${BRAND_SHORT[it.brand]}</span>
+      </div>
+      <div class="name">${esc(it.name_ja)}</div>
+      <div class="price"><b>${won(it.price_krw)}</b><i>/</i><span>${yen(it.price_krw)}</span></div>
+      <div class="tags">${tags}</div>
+      <button class="copy" data-copy="${it.slug}">📋 韓国語コピー</button>
+    </article>`;
+  }
+
+  function renderList(){
+    const arr = filtered();
+    const root = document.getElementById('listRoot');
+    document.getElementById('countText').innerHTML = `全<b>${arr.length}</b>件を表示中`;
+    if (!arr.length) {
+      root.innerHTML = `<div class="empty" style="grid-column:1/-1"><div class="ic">🔍</div><b>該当する商品がありません</b><p>検索ワードやブランド・カテゴリを変えてみてください。</p></div>`;
+      return;
+    }
+    root.innerHTML = arr.map(cardHTML).join('');
+  }
+
+  function renderClip(){
+    const arr = Array.from(clips).map(s => ITEMS.find(i => i.slug === s)).filter(Boolean);
+    const root = document.getElementById('clipRoot');
+    document.getElementById('clipCountText').textContent = `${arr.length}件`;
+    if (!arr.length) {
+      root.innerHTML = `<div class="empty" style="grid-column:1/-1"><div class="ic">♡</div><b>まだクリップがありません</b><p>商品カードの「♡ クリップ」を押すと、ここに保存されます。<br />保存した商品はこの端末に残ります。</p><button class="btn-go" id="goListBtn" type="button">商品リストを見る</button></div>`;
+      return;
+    }
+    root.innerHTML = arr.map(cardHTML).join('');
+  }
+
+  function toggleClip(slug){
+    if (!ITEMS.some(i => i.slug === slug)) return;
+    const wasOn = clips.has(slug);
+    if (wasOn) clips.delete(slug); else clips.add(slug);
+    saveClips();
+    updateClipCount();
+    H.toast(wasOn ? 'クリップを外しました' : 'クリップに保存しました');
+    renderList();
+    renderClip();
+    document.querySelectorAll('#detailSheet [data-clip]').forEach(b => {
+      if (b.dataset.clip !== slug) return;
+      const now = clips.has(slug);
+      b.classList.toggle('on', now);
+      b.textContent = now ? '♥ クリップ済' : '♡ クリップ';
+      b.setAttribute('aria-pressed', String(now));
+    });
+  }
+
+  /* ── copy ── */
+  function copyItem(slug, btn){
+    const it = ITEMS.find(x => x.slug === slug);
+    if (!it) return;
+    H.copy(it.name_ko, 'コピーしました！');
+    if (btn) {
+      const isModalBtn = btn.classList.contains('btn-primary');
+      const orig = isModalBtn ? '📋 韓国語コピー' : '📋 韓国語コピー';
+      btn.classList.add('copied');
+      btn.textContent = '✓ コピーしました';
+      setTimeout(() => { btn.classList.remove('copied'); btn.textContent = orig; }, 1400);
+    }
+  }
+
+  /* ── tags for detail ── */
+  function detailTags(it){
+    let h = '';
+    (it.cats || []).forEach(c => { h += `<span class="tag cat">${esc(c)}</span>`; });
+    if (it.promo) h += `<span class="tag promo">${esc(it.promo)}対象</span>`;
+    if (it.spicy > 0) h += `<span class="tag spicy">辛さ ${it.spicy} / 3</span>`;
+    if (it.quarantine) h += `<span class="tag quar">検疫NG</span>`;
+    return h;
+  }
+
+  /* ── detail modal ── */
+  function openDetail(slug){
+    const it = ITEMS.find(x => x.slug === slug);
+    if (!it) return;
+    const on = clips.has(it.slug);
+    const mapQuery = it.brand === '7-ELEVEN' ? '세븐일레븐' : (it.brand === 'CU' ? 'CU 편의점' : 'GS25');
+    const sheet = document.getElementById('detailSheet');
+    sheet.innerHTML = `
+      <div class="grab"></div>
+      <button class="sheet-close" data-act="close-detail" aria-label="閉じる">✕</button>
+      <div class="d-top">
+        <div class="d-thumb"><img src="${it.img}" alt="${esc(it.name_ja)}" /></div>
+        <div class="d-info">
+          <div class="d-brandline">
+            <span class="d-brand ${BRAND_CLASS[it.brand]}">${BRAND_SHORT[it.brand]}</span>
+            ${it.date_label ? `<span class="d-cat">${esc(it.date_label)}</span>` : `<span class="d-cat">${esc(it.status || '')}</span>`}
+            <button class="d-clip ${on ? 'on' : ''}" data-clip="${it.slug}" aria-pressed="${on}" aria-label="クリップに保存">${on ? '♥ クリップ済' : '♡ クリップ'}</button>
+          </div>
+          <h3 class="d-name">${esc(it.name_ja)}</h3>
+          <div class="d-price"><b>${won(it.price_krw)}</b><i>/</i><span>${yen(it.price_krw)}</span></div>
+          <div class="d-tags">${detailTags(it)}</div>
+        </div>
+      </div>
+      <div class="d-kr"><div class="lab">韓国語の商品名（検索用）</div><div class="kr" id="detailKr">${esc(it.name_ko)}</div></div>
+      <div class="d-tip">${esc(it.tip)}</div>
+      <div class="d-note">${esc(it.note)}</div>
+      ${it.quarantine ? `<div class="d-warn">⚠️ 検疫NG：肉が入っているため日本へ持ち帰れません。韓国で食べきってください。</div>` : ''}
+      <div class="d-actions">
+        <button class="btn-primary" data-copy="${it.slug}">📋 韓国語コピー</button>
+        <button class="btn-dark" data-clerk="${it.slug}">🙋 店員さんに見せる</button>
+      </div>
+      <a class="d-map" href="https://map.naver.com/p/search/${encodeURIComponent(mapQuery)}" target="_blank" rel="noopener">🗺️ NAVER Mapで近くの${BRAND_FULL[it.brand]}を探す</a>
+    `;
+    document.getElementById('detailOverlay').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeDetail(){
+    document.getElementById('detailOverlay').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  /* ── clerk card ── */
+  function showClerk(slug){
+    const it = ITEMS.find(x => x.slug === slug);
+    if (!it) return;
+    clerkSlug = slug;
+    document.getElementById('clerkImg').src = it.img;
+    document.getElementById('clerkName').textContent = it.name_ko;
+    document.getElementById('clerkPrice').textContent = `${won(it.price_krw)}（${yen(it.price_krw)}）`;
+    setClerkPhrase('ask');
+    document.getElementById('clerk').classList.add('open');
+  }
+  function setClerkPhrase(kind){
+    const p = document.getElementById('clerkPhrase');
+    const jp = document.getElementById('clerkPhraseJp');
+    if (kind === 'bag') { p.textContent = '봉투 주세요'; jp.textContent = '袋をください'; }
+    else { p.textContent = '이거 있어요?'; jp.textContent = 'これ、ありますか？'; }
+    document.querySelectorAll('#clerk .c-toggle button').forEach(b => b.classList.toggle('active', b.dataset.ph === kind));
+  }
+  function closeClerk(){
+    document.getElementById('clerk').classList.remove('open');
+  }
+
+  /* ── tabs ── */
+  function switchTab(tab){
+    state.tab = tab;
+    document.querySelectorAll('.tab').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
+    document.getElementById('view-list').classList.toggle('hidden', tab !== 'list');
+    document.getElementById('view-stock').classList.toggle('hidden', tab !== 'stock');
+    document.getElementById('view-clip').classList.toggle('hidden', tab !== 'clip');
+    if (tab === 'clip') renderClip();
+    window.scrollTo(0, 0);
+  }
+
+  /* ── events ── */
+  document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => switchTab(b.dataset.tab)));
+  document.getElementById('brandTabs').addEventListener('click', e => {
+    const b = e.target.closest('.bt'); if (!b) return;
+    state.brand = b.dataset.brand;
+    document.querySelectorAll('.bt').forEach(x => x.classList.toggle('active', x === b));
+    renderList();
+  });
+  document.getElementById('catRow').addEventListener('click', e => {
+    const c = e.target.closest('.cat-chip'); if (!c) return;
+    state.cat = c.dataset.cat;
+    document.querySelectorAll('.cat-chip').forEach(x => x.classList.toggle('active', x === c));
+    renderList();
+  });
+
+  const searchInput = document.getElementById('searchInput');
+  const searchBox = document.getElementById('searchBox');
+  searchInput.addEventListener('input', () => {
+    state.q = searchInput.value;
+    searchBox.classList.toggle('has-val', !!searchInput.value);
+    renderList();
+  });
+  document.getElementById('searchClear').addEventListener('click', () => {
+    searchInput.value = '';
+    state.q = '';
+    searchBox.classList.remove('has-val');
+    renderList();
+    searchInput.focus();
+  });
+
+  function onGridClick(e){
+    const clip = e.target.closest('.clip');
+    if (clip) { toggleClip(clip.dataset.clip); return; }
+    const cp = e.target.closest('.copy');
+    if (cp) { copyItem(cp.dataset.copy, cp); return; }
+    if (e.target.closest('#goListBtn')) { switchTab('list'); return; }
+    const card = e.target.closest('.card');
+    if (card) openDetail(card.dataset.slug);
+  }
+  document.getElementById('listRoot').addEventListener('click', onGridClick);
+  document.getElementById('clipRoot').addEventListener('click', onGridClick);
+
+  document.getElementById('detailSheet').addEventListener('click', e => {
+    if (e.target.closest('[data-act="close-detail"]')) { closeDetail(); return; }
+    const clip = e.target.closest('[data-clip]');
+    if (clip) { toggleClip(clip.dataset.clip); return; }
+    const cp = e.target.closest('[data-copy]');
+    if (cp) { copyItem(cp.dataset.copy, cp); return; }
+    const ck = e.target.closest('[data-clerk]');
+    if (ck) { showClerk(ck.dataset.clerk); return; }
+  });
+  document.getElementById('detailOverlay').addEventListener('click', e => { if (e.target.id === 'detailOverlay') closeDetail(); });
+  document.getElementById('clerkClose').addEventListener('click', closeClerk);
+  document.querySelectorAll('#clerk .c-toggle button').forEach(b => b.addEventListener('click', () => setClerkPhrase(b.dataset.ph)));
+  document.getElementById('affiliate').addEventListener('click', e => {
+    const a = e.target.closest('.af-chip'); if (!a) return;
+    e.preventDefault();
+    H.toast('準備中です（アフィリエイト枠）');
+  });
+  document.getElementById('phraseList').addEventListener('click', e => {
+    const r = e.target.closest('.phrase-row'); if (!r) return;
+    H.copy(r.dataset.copy, 'コピーしました！');
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') { closeClerk(); closeDetail(); }
+  });
+
+  /* init */
+  updateClipCount();
+  renderList();
+  renderClip();
+})();
+</script>
+</body>
+</html>
