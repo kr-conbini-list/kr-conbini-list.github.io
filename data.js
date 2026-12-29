@@ -698,3 +698,72 @@ window.KR_HELP = (function(){
   }
   return { won: won, yen: yen, esc: esc, hashtags: hashtags, toast: toast, copy: copy };
 })();
+
+/* ───────────────────────────────────────────────────────────────
+   ✈️ チェックリスト（旅行準備チェック）用データ — 2026-12-29 追加
+   ─────────────────────────────────────────────────────────────── */
+
+/* アフィリエイト（PR）リンク設定
+   発行された URL を options の url に1行入れるだけで、チェックリストの該当スロットが
+   すぐ有効になります。url が空のあいだは「準備中」と表示されます（ダミーURLは入れないこと）。
+   slot: esim / transit / hotel / beauty */
+window.KR_AFFILIATE = {
+  esim: {
+    via: "Klook・Creatrip",
+    options: [
+      { label: "Klook", url: "" },
+      { label: "Creatrip", url: "" }
+    ]
+  },
+  transit: {
+    via: "Klook・Creatrip",
+    options: [
+      { label: "Klook（AREX）", url: "" },
+      { label: "Creatrip（交通カード）", url: "" }
+    ]
+  },
+  hotel: {
+    via: "Klook",
+    options: [
+      { label: "Klook", url: "" }
+    ]
+  },
+  beauty: {
+    via: "Creatrip",
+    options: [
+      { label: "Creatrip 予約金（Deposit）商品", url: "" }
+    ]
+  }
+};
+
+/* チェックリスト 3段階（出発前 / 韓国現地で / 帰国前）
+   item: id（保存キー） / text / note / optional（任意） / slot（PR枠） / entryInfo / action{label, tab} / warn */
+window.KR_CHECKLIST = {
+  sections: [
+    {
+      id: "before", emoji: "🧳", title: "出発前", hint: "予約・準備",
+      items: [
+        { id: "passport", text: "パスポート有効期限確認", note: "入国時に有効なパスポートか、残りの有効期間もチェック。" },
+        { id: "entry", text: "K-ETA・電子入国申告（e-Arrival Card）確認", note: "日本人は2027年12月31日までK-ETA免除（申請不要）。ただし入国申告書（紙またはe-Arrival Card）は必要です。", entryInfo: true },
+        { id: "plug", text: "変換プラグ（C／SEタイプ）", note: "韓国は220V。日本のプラグにはC／SEタイプの変換プラグが必要です。" },
+        { id: "esim", text: "韓国eSIM・SIM", note: "現地で使うデータ通信を事前に準備。", slot: "esim" },
+        { id: "transit", text: "空港鉄道（AREX）・交通カード（T-money／WOWPASS）", note: "空港から市内への移動と交通カードを準備。", slot: "transit" },
+        { id: "hotel", text: "ホテル・人気エリア宿泊確認", note: "予約確認書と住所（英語または韓国語）をオフラインでも見られるように。", slot: "hotel" },
+        { id: "beauty", text: "美容・ヘア・スナップ予約", optional: true, note: "任意 — 予約金（Deposit）商品を使うとお得に予約できる場合があります。", slot: "beauty" }
+      ]
+    },
+    {
+      id: "during", emoji: "🇰🇷", title: "韓国現地で", hint: "コンビニ",
+      items: [
+        { id: "stock", text: "コンビニ在庫照会アプリ準備", note: "ポケットCU・ウリドンネGS・セブンイレブンの在庫検索アプリの使い方を確認。", action: { label: "📱 在庫検索を見る", tab: "stock" } },
+        { id: "clip", text: "ほしい商品をクリップ＆韓国語コピー", note: "気になる商品を♡クリップして、店員さんに見せるカードもチェック。", action: { label: "♡ クリップを見る", tab: "clip" } }
+      ]
+    },
+    {
+      id: "after", emoji: "🛫", title: "帰国前", hint: "持ち込み",
+      items: [
+        { id: "ng", text: "日本持ち込みNGチェック", warn: "⚠️ 検疫NG：肉類・加工肉（ソーセージ・ハム・牛肉・豚肉・鶏肉など）は日本への持ち込みが禁止です。韓国で食べきってください。" }
+      ]
+    }
+  ]
+};

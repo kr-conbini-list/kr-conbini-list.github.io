@@ -64,10 +64,11 @@
   .title small { display: block; font-size: 9.8px; font-weight: 600; color: var(--sub); letter-spacing: 0; margin-top: 3px; white-space: nowrap; }
   .rate { flex: none; font-size: 9.5px; font-weight: 800; color: #1864ab; background: #f1f7fd; border: 1px solid #dbe9f7; border-radius: 999px; padding: 4px 7px; line-height: 1.15; text-align: center; white-space: nowrap; }
   .rate small { display: block; font-size: 8.5px; font-weight: 600; color: #6b8fb5; }
-  .tabs { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 5px; padding: 0 12px 9px; }
-  .tab { height: 36px; border: 1.5px solid #e4ddd3; border-radius: 11px; background: #fff; font-size: 11.5px; font-weight: 900; color: #6f665b; display: flex; align-items: center; justify-content: center; gap: 4px; white-space: nowrap; padding: 0 2px; letter-spacing: -.3px; transition: all .15s; }
+  .tabs { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 5px; padding: 0 12px 9px; }
+  .tab { height: 36px; border: 1.5px solid #e4ddd3; border-radius: 11px; background: #fff; font-size: 11.5px; font-weight: 900; color: #6f665b; display: flex; align-items: center; justify-content: center; gap: 3px; white-space: nowrap; padding: 0 2px; letter-spacing: -.4px; transition: all .15s; }
+  .tab .ti { flex: none; line-height: 1; }
   .tab.active { background: var(--ink); border-color: var(--ink); color: #fff; }
-  .tab .cnt { font-size: 10px; font-weight: 900; color: #d6336c; }
+  .tab .cnt { font-size: 10px; font-weight: 900; color: #d6336c; margin-left: 1px; }
   .tab.active .cnt { color: #ffc2d0; }
 
   /* ── Filters ── */
@@ -249,6 +250,46 @@
   .kr-toast { position: fixed; left: 50%; bottom: 28px; transform: translate(-50%, 10px); z-index: 120; background: var(--ink); color: #fff; font-size: 12px; font-weight: 800; padding: 9px 15px; border-radius: 999px; opacity: 0; pointer-events: none; transition: all .2s; white-space: nowrap; box-shadow: 0 6px 20px rgba(0,0,0,.18); }
   .kr-toast.show { opacity: 1; transform: translate(-50%, 0); }
 
+  /* ── Checklist view (旅行準備チェック) ── */
+  .check { padding: 14px 14px 6px; }
+  .check-progress { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 12px 13px; box-shadow: 0 1px 2px rgba(47,43,39,.04); }
+  .chk-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 13px; font-weight: 900; letter-spacing: -.3px; }
+  .chk-count { flex: none; font-size: 10.5px; font-weight: 900; color: #fff; background: var(--pink); border-radius: 999px; padding: 3px 9px; line-height: 1.2; }
+  .chk-bar { margin-top: 8px; height: 8px; border-radius: 999px; background: var(--pink-soft); overflow: hidden; }
+  .chk-bar > span { display: block; height: 100%; width: 0%; border-radius: 999px; background: linear-gradient(90deg,#ff8fa3,var(--pink)); transition: width .25s ease; }
+  .chk-intro { margin: 9px 2px 0; font-size: 10.5px; font-weight: 600; color: var(--sub); line-height: 1.55; }
+  .chk-sec { margin-top: 18px; }
+  .chk-sec-head { display: flex; align-items: center; gap: 6px; margin-bottom: 8px; font-size: 13.5px; font-weight: 900; letter-spacing: -.3px; }
+  .chk-sec-head .hint { margin-left: auto; font-size: 9.5px; font-weight: 600; color: #a59d92; }
+  .chk-item { background: #fff; border-radius: 16px; box-shadow: 0 1px 2px rgba(47,43,39,.05); margin-bottom: 8px; overflow: hidden; border: 1px solid transparent; transition: background .15s, border-color .15s; }
+  .chk-item.done { background: #fff5f8; border-color: var(--pink-line); }
+  .chk-tap { display: flex; align-items: flex-start; gap: 10px; width: 100%; border: none; background: transparent; padding: 11px 12px; text-align: left; font-family: inherit; }
+  .chk-tap:active { transform: scale(.99); }
+  .chk-box { flex: none; width: 24px; height: 24px; margin-top: 1px; border-radius: 8px; border: 2px solid #e0d8cc; background: #fff; color: transparent; font-size: 13px; font-weight: 900; display: flex; align-items: center; justify-content: center; line-height: 1; transition: all .15s; }
+  .chk-item.done .chk-box { border-color: var(--pink); background: var(--pink); color: #fff; }
+  .chk-texts { flex: 1; min-width: 0; display: block; }
+  .chk-text { display: block; font-size: 12.8px; font-weight: 800; line-height: 1.4; letter-spacing: -.2px; word-break: keep-all; overflow-wrap: break-word; }
+  .chk-item.done .chk-text { color: #b5899a; }
+  .chk-opt { display: inline-block; margin-left: 4px; font-size: 9px; font-weight: 800; color: #8d857b; background: #f4efe8; border-radius: 999px; padding: 1px 5px; vertical-align: 1px; }
+  .chk-note { display: block; margin-top: 3px; font-size: 10.3px; line-height: 1.5; color: var(--sub); font-weight: 500; }
+  .chk-extra { padding: 0 12px 11px 46px; display: flex; flex-wrap: wrap; align-items: center; gap: 5px; }
+  .chk-link { display: inline-flex; align-items: center; gap: 3px; height: 29px; padding: 0 10px; border-radius: 9px; border: 1px solid #cfe3fa; background: #f1f7fd; color: #1864ab; font-size: 10.5px; font-weight: 800; text-decoration: none; }
+  .chk-action { display: inline-flex; align-items: center; gap: 3px; height: 29px; padding: 0 10px; border-radius: 9px; border: 1px solid #e4ddd3; background: #fbf9f5; color: #4a443d; font-size: 10.5px; font-weight: 800; }
+  .chk-link:active, .chk-action:active { transform: scale(.97); }
+  .chk-via { width: 100%; font-size: 9.5px; font-weight: 700; color: #a59d92; }
+  .chk-chip { display: inline-flex; align-items: center; gap: 3px; height: 27px; padding: 0 8px; border-radius: 999px; border: 1px dashed #ddd4c7; background: #fbf9f5; color: #8d857b; font-size: 10px; font-weight: 800; text-decoration: none; }
+  .chk-chip i { font-style: normal; font-size: 8.5px; font-weight: 800; color: #a59d92; background: #fff; border: 1px solid #eee7dc; border-radius: 999px; padding: 0 4px; }
+  .chk-chip.on { border-style: solid; border-color: #cfe3fa; background: #f1f7fd; color: #1864ab; }
+  .chk-info { width: 100%; background: #f1f7fd; border: 1px solid #dbe9f7; border-radius: 10px; padding: 8px 10px; font-size: 10px; line-height: 1.55; color: #31577a; font-weight: 600; }
+  .chk-info b { color: #1864ab; }
+  .chk-info .q { display: block; margin-top: 5px; color: #8a5a00; background: var(--amber-soft); border-radius: 7px; padding: 5px 7px; font-weight: 700; }
+  .chk-info .chk-links { display: flex; gap: 5px; flex-wrap: wrap; margin-top: 6px; }
+  .chk-info .chk-link { height: 26px; font-size: 10px; }
+  .chk-warn { width: 100%; background: var(--danger-soft); border: 1px solid #ffc9c9; border-radius: 10px; padding: 8px 10px; font-size: 10.3px; font-weight: 700; line-height: 1.5; color: #c92a2a; }
+  .chk-pr { margin-top: 18px; border: 1px dashed #d9d1c5; border-radius: 12px; padding: 9px 11px; background: #fffdf9; font-size: 9.5px; line-height: 1.6; color: #8d857b; font-weight: 600; }
+  .chk-pr b { color: #5d554c; }
+  .chk-foot { margin: 12px 2px 0; text-align: center; font-size: 9.5px; color: #a59d92; line-height: 1.6; }
+
   .hidden { display: none !important; }
 
   @media (max-width: 350px) {
@@ -256,9 +297,13 @@
     .title { font-size: 15px; }
     .rate { font-size: 9px; padding: 3px 6px; }
     .tabs { padding: 0 10px 8px; gap: 4px; }
-    .tab { font-size: 10.5px; gap: 2px; }
+    .tab { font-size: 10px; letter-spacing: -.5px; gap: 2px; }
     .filters { padding: 8px 11px 7px; }
     .grid { padding: 10px 11px 4px; gap: 9px; }
+  }
+  @media (max-width: 340px) {
+    .tab .ti { display: none; }
+    .tab { font-size: 10.5px; letter-spacing: -.4px; }
   }
 </style>
 </head>
@@ -270,9 +315,10 @@
       <div class="rate">1,000₩ ≒ 約120円<small>目安・2026.12</small></div>
     </div>
     <nav class="tabs" id="mainTabs" aria-label="メインメニュー">
-      <button class="tab active" id="tab-list" data-tab="list">🛍️ 商品リスト</button>
-      <button class="tab" id="tab-stock" data-tab="stock">📱 在庫検索</button>
-      <button class="tab" id="tab-clip" data-tab="clip"><span>♡ クリップ (<span class="cnt" id="tabClipCount">0</span>)</span></button>
+      <button class="tab active" id="tab-list" data-tab="list"><span class="ti">🛍️</span>商品リスト</button>
+      <button class="tab" id="tab-stock" data-tab="stock"><span class="ti">📱</span>在庫検索</button>
+      <button class="tab" id="tab-clip" data-tab="clip"><span class="ti">♡</span>クリップ<span class="cnt" id="tabClipCount">0</span></button>
+      <button class="tab" id="tab-check" data-tab="check"><span class="ti">✈️</span>チェック</button>
     </nav>
   </header>
 
@@ -416,6 +462,11 @@
     <div class="grid" id="clipRoot"></div>
     <p class="clip-note">♡ を押した商品は、この端末のブラウザに保存されます。お気に入りをまとめておくと、お店で探すときに便利です。</p>
   </main>
+
+  <!-- ============ CHECK VIEW (旅行準備チェック) ============ -->
+  <main id="view-check" class="hidden">
+    <div class="check" id="checkRoot"></div>
+  </main>
 </div>
 
 <!-- ============ DETAIL MODAL ============ -->
@@ -472,6 +523,104 @@
   }
   function updateClipCount(){
     document.getElementById('tabClipCount').textContent = String(clips.size);
+  }
+
+  /* ── checklist (localStorage: kr_conbini_checklist_v1) ── */
+  const CHECK_KEY = 'kr_conbini_checklist_v1';
+  const CHK = window.KR_CHECKLIST || { sections: [] };
+  const AFF = window.KR_AFFILIATE || {};
+  let checked = loadChecked();
+
+  function allCheckIds(){
+    const ids = [];
+    (CHK.sections || []).forEach(sec => (sec.items || []).forEach(it => ids.push(it.id)));
+    return ids;
+  }
+  function loadChecked(){
+    try {
+      const raw = localStorage.getItem(CHECK_KEY);
+      const arr = raw ? JSON.parse(raw) : [];
+      const valid = new Set(allCheckIds());
+      return new Set(Array.isArray(arr) ? arr.filter(id => typeof id === 'string' && valid.has(id)) : []);
+    } catch(e){ return new Set(); }
+  }
+  function saveChecked(){
+    try { localStorage.setItem(CHECK_KEY, JSON.stringify(Array.from(checked))); } catch(e){}
+  }
+  function toggleCheck(id){
+    if (!allCheckIds().includes(id)) return;
+    if (checked.has(id)) checked.delete(id); else checked.add(id);
+    saveChecked();
+    updateCheckUI();
+  }
+  function chkExtraHtml(it){
+    let h = '';
+    if (it.slot) {
+      const slot = AFF[it.slot];
+      if (slot) {
+        h += `<span class="chk-via">PR枠 · ${esc(slot.via)}</span>`;
+        (slot.options || []).forEach(op => {
+          if (op.url) h += `<a class="chk-chip on" href="${esc(op.url)}" target="_blank" rel="sponsored noopener">${esc(op.label)} ↗</a>`;
+          else h += `<span class="chk-chip">${esc(op.label)}<i>準備中</i></span>`;
+        });
+      }
+    }
+    if (it.entryInfo) {
+      h += `<div class="chk-info">
+        <b>K-ETA</b>：日本人は <b>2027年12月31日</b>までK-ETAの一時免除（申請不要）。<br />
+        <b>入国申告書</b>：K-ETA免除で入国する人は必要です。通常は韓国到着3日前から <b>e-Arrival Card</b>（公式・無料）でオンライン提出できます（提出から72時間有効）。
+        <span class="q">現在、e-Arrival Card の公式サイトはシステム点検中（2026年12月14日〜2027年1月6日・予定）。この間は機内または空港で<b>紙の入国申告書</b>を記入してください。</span>
+        <span class="chk-links">
+          <a class="chk-link" href="https://www.k-eta.go.kr/" target="_blank" rel="noopener">K-ETA公式 ↗</a>
+          <a class="chk-link" href="https://www.e-arrivalcard.go.kr/" target="_blank" rel="noopener">e-Arrival Card公式 ↗</a>
+        </span>
+      </div>`;
+    }
+    if (it.action) {
+      h += `<button class="chk-action" type="button" data-tab="${esc(it.action.tab)}">${esc(it.action.label)}</button>`;
+    }
+    if (it.warn) h += `<div class="chk-warn">${esc(it.warn)}</div>`;
+    return h ? `<div class="chk-extra">${h}</div>` : '';
+  }
+  function updateCheckUI(){
+    const root = document.getElementById('checkRoot');
+    if (!root) return;
+    root.querySelectorAll('[data-chk-item]').forEach(el => {
+      const on = checked.has(el.dataset.chkItem);
+      el.classList.toggle('done', on);
+      const tap = el.querySelector('.chk-tap');
+      if (tap) tap.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    const ids = allCheckIds();
+    const n = ids.filter(id => checked.has(id)).length;
+    const c = document.getElementById('chkCount');
+    if (c) c.textContent = `${n} / ${ids.length} 完了`;
+    const f = document.getElementById('chkFill');
+    if (f) f.style.width = (ids.length ? Math.round(n / ids.length * 100) : 0) + '%';
+  }
+  function renderCheck(){
+    const root = document.getElementById('checkRoot');
+    let html = `<div class="check-progress">
+      <div class="chk-top"><span>✈️ 韓国旅行 準備チェックリスト</span><span class="chk-count" id="chkCount"></span></div>
+      <div class="chk-bar"><span id="chkFill"></span></div>
+    </div>
+    <p class="chk-intro">出発前 → 現地 → 帰国前の順にチェック。チェックした内容はこの端末のブラウザに保存されます。</p>`;
+    (CHK.sections || []).forEach(sec => {
+      html += `<section class="chk-sec"><div class="chk-sec-head"><span>${sec.emoji || ''}</span>${esc(sec.title)}<span class="hint">${esc(sec.hint || '')}</span></div>`;
+      (sec.items || []).forEach(it => {
+        html += `<div class="chk-item" data-chk-item="${esc(it.id)}">
+          <button class="chk-tap" type="button" aria-pressed="false">
+            <span class="chk-box" aria-hidden="true">✓</span>
+            <span class="chk-texts"><span class="chk-text">${esc(it.text)}${it.optional ? '<span class="chk-opt">任意</span>' : ''}</span>${it.note ? `<span class="chk-note">${esc(it.note)}</span>` : ''}</span>
+          </button>${chkExtraHtml(it)}
+        </div>`;
+      });
+      html += `</section>`;
+    });
+    html += `<div class="chk-pr"><b>PR</b>｜当ページにはアフィリエイト広告（プロモーションリンク）が含まれています。リンク経由でのご予約・ご購入により、運営者が収益を得る場合があります。<br />※ アフィリエイトリンクは現在<b>準備中</b>です。発行され次第、このページから開けるようになります。</div>
+    <div class="chk-foot">このページの内容は2026年12月時点の確認です。入国・検疫ルールは必ず公式サイトで最新情報をご確認ください。</div>`;
+    root.innerHTML = html;
+    updateCheckUI();
   }
 
   /* ── search normalize (katakana → hiragana) ── */
@@ -648,6 +797,7 @@
     document.getElementById('view-list').classList.toggle('hidden', tab !== 'list');
     document.getElementById('view-stock').classList.toggle('hidden', tab !== 'stock');
     document.getElementById('view-clip').classList.toggle('hidden', tab !== 'clip');
+    document.getElementById('view-check').classList.toggle('hidden', tab !== 'check');
     if (tab === 'clip') renderClip();
     window.scrollTo(0, 0);
   }
@@ -693,6 +843,16 @@
   }
   document.getElementById('listRoot').addEventListener('click', onGridClick);
   document.getElementById('clipRoot').addEventListener('click', onGridClick);
+  document.getElementById('checkRoot').addEventListener('click', e => {
+    const tap = e.target.closest('.chk-tap');
+    if (tap) {
+      const item = tap.closest('[data-chk-item]');
+      if (item) toggleCheck(item.dataset.chkItem);
+      return;
+    }
+    const act = e.target.closest('.chk-action');
+    if (act && act.dataset.tab) switchTab(act.dataset.tab);
+  });
 
   document.getElementById('detailSheet').addEventListener('click', e => {
     if (e.target.closest('[data-act="close-detail"]')) { closeDetail(); return; }
@@ -723,6 +883,7 @@
   updateClipCount();
   renderList();
   renderClip();
+  renderCheck();
 })();
 </script>
 </body>
