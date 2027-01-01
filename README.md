@@ -4,7 +4,7 @@
 `/workspace/conbini-list`（日本コンビニの韓国語版）は一切変更していません。
 
 - **公開URL**: https://kr-conbini-list.github.io/ （GitHub 組織 `kr-conbini-list` / リポジトリ `kr-conbini-list/kr-conbini-list.github.io`・`main`・Pages `/ (root)`）
-- **公開ファイル**: `index.html`・`data.js`・`images/`（39枚）・`og-image.png`（OGP 1200×630）・`README.md` のみ。`preview-*.html` はローカル検討用で公開対象外。
+- **公開ファイル**: `index.html`・`data.js`・`images/`（39枚）・`og-image-v3.png`（OGP 1200×630）・`og-image.png`（同内容の予備）・`README.md` のみ。`preview-*.html` はローカル検討用で公開対象外。
 
 ## ファイル構成
 
@@ -17,7 +17,8 @@ kr-conbini-jp/（ローカル作業フォルダ）
 ├── preview-d-hybrid.html       ← D案：ことりっぷベース＋LIPSメダル/タグ＋もぐナビ配色（ローカルのみ）
 ├── data.js                     ← 共通データ（39品）＋共通ヘルパー（KR_ITEMS / KR_HELP）
 ├── images/                     ← ローカル商品画像 39枚（images/{slug}.jpg、正方形・長辺640px）
-├── og-image.png                ← OGP 代表画像（1200×630）
+├── og-image-v3.png             ← OGP 代表画像（1200×630・2027.1 / 39選）
+├── og-image.png                ← og-image-v3.png と同じ内容（旧パス参照用の予備）
 └── README.md
 ```
 
@@ -75,7 +76,8 @@ kr-conbini-jp/（ローカル作業フォルダ）
 - **画像**: 新作9枚はすべて白背景の公式パックショット（640×640 JPEG・#FFFFFF）。CU＝CU公式サイト商品画像（kcombo.com/img/new 経由の透過PNGを白背景に合成）、GS25＝우리동네GS（product.woodongs.com）公式商品画像750×750、7-ELEVEN＝편의점도감（pyeondogam.com、7-ELEVEN公式商品画像）900×900。
 - **2タブ**: 新作は `kr` 6品（#33・35・36・37・38・39）＋ `jp` 3品（#31・32・34）。韓国タブ 18→24品、日本人タブ 17→20品（合計39品）。
 - **ヘッダー/メタ**: `39選`・`目安・2027.1`・`2027年1月時点` に更新。インサイト文面は `2027年1月の新作まで！` を追加。
-- **据え置き**: 既存30品・既存画像・ランキングメダル・クリップ・在庫検索・チェックリスト・アフィリエイト枠・og-image.png は変更なし。
+- **据え置き**: 既存30品・既存画像・ランキングメダル・クリップ・在庫検索・チェックリスト・アフィリエイト枠は変更なし。
+- **OG画像（2027-01-01 v3）**: `og-image-v3.png` を新規作成（クリーム背景・ピンクのポイント・白背景の公式パックショット4種＝バナナ牛乳・ビヨット チョコリング・ヨンセ牛乳チョコ生クリームパン・ドバイ式モチモチクッキーはそのまま、バッジを `2027.1`、サブタイトルを `39選` に更新）。`og:image` / `twitter:image` を `https://kr-conbini-list.github.io/og-image-v3.png` に変更し、旧パス `og-image.png` も同内容で上書き（SNSキャッシュ更新用）。生成スクリプトは `/workspace/kr-conbini-jp-deploy-tools/make_og_v3.py`。
 
 ## 機能（正式版 index.html — D案ハイブリッド）
 
