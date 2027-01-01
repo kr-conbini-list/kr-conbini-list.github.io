@@ -852,7 +852,7 @@ window.KR_ITEMS = [
 {
   "slug": "hyeja-banban-jeyuk-dosirak",
   "brand": "GS25",
-  "name_ja": "ヘジャ パンパン・ジェユク弁当（ウマ娘コラボ）",
+  "name_ja": "ヘジャ 半々ジェユク弁当（ウマ娘コラボ）",
   "name_ko": "혜자) 반반제육 도시락",
   "price_krw": 5800,
   "cats": [
@@ -927,7 +927,7 @@ window.KR_ITEMS = [
 {
   "slug": "strawberry-meringue-roll",
   "brand": "7-ELEVEN",
-  "name_ja": "いちごメレンゲロール（딸기머랭롤）",
+  "name_ja": "いちごメレンゲロール",
   "name_ko": "딸기머랭롤",
   "price_krw": 4900,
   "cats": [
